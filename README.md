@@ -1,6 +1,6 @@
 # Optimal RCS42 schedules on Frontier and JUPITER
 
-[Replay guide](proof/START-HERE.md) · [Frontier exchange](proof/frontier-complete/proof.md) · [Frontier total](proof/frontier-complete/total-proof.md) · [JUPITER total](proof/jupiter-complete/total-proof.md)
+[Replay guide](proof/START-HERE.md) · [Frontier exchange](proof/frontier-complete/proof.md) · [Frontier total](proof/frontier-complete/total-proof.md) · [JUPITER exchange](proof/jupiter-complete/proof.md) · [JUPITER total](proof/jupiter-complete/total-proof.md)
 
 These schedules minimize the model cost of simulating a 6 × 7 random circuit over 20 cycles. Exchange time counts communication. Total time adds computation. Both objectives use kernel time to break ties. The proofs cover all initial layouts and gate reorderings admitted by QArena. The times below are rounded predictions from the benchmark model.
 
@@ -8,6 +8,7 @@ These schedules minimize the model cost of simulating a 6 × 7 random circuit ov
 |---|---|---|---|
 | [sl-rcs42-F](https://qarena.ai/b/simlayout/leaderboard?i=sl-rcs42-F) | 8.42213 model s | [dsouvage #84](https://qarena.ai/b/simlayout/s/84) | 2026-12-31 |
 | [sl-rcs42-F-total](https://qarena.ai/b/simlayout/leaderboard?i=sl-rcs42-F-total) | 11.48059 model s | [dsouvage #86](https://qarena.ai/b/simlayout/s/86) | 2026-12-31 |
+| [sl-rcs42-J](https://qarena.ai/b/simlayout/leaderboard?i=sl-rcs42-J) | 8.34507 model s | [dsouvage #88](https://qarena.ai/b/simlayout/s/88) | 2027-01-01 |
 | [sl-rcs42-J-total](https://qarena.ai/b/simlayout/leaderboard?i=sl-rcs42-J-total) | 10.64134 model s | [dsouvage #85](https://qarena.ai/b/simlayout/s/85) | 2026-12-31 |
 
 These schedules extend [clearspring3 #76](https://qarena.ai/b/simlayout/s/76), [dsouvage #80](https://qarena.ai/b/simlayout/s/80) and [dsouvage #83](https://qarena.ai/b/simlayout/s/83). The included QArena verifier copies retain their original licenses and notices.

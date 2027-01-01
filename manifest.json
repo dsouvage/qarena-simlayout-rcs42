@@ -44,6 +44,16 @@
       "date": "2026-12-31"
     },
     {
+      "instance": "simlayout/sl-rcs42-J",
+      "title": "JUPITER, 42-qubit circuit exchange",
+      "result": "8.34507 model s",
+      "entry": 88,
+      "url": "https://qarena.ai/b/simlayout/leaderboard?i=sl-rcs42-J",
+      "proof": "https://qarena.ai/proofs/simlayout/sl-rcs42-F/rcs42-dsouvage-1-of-3.zip",
+      "method": "Exact rational route-price, clique & branch-and-bound certificates (Python/NumPy replay)",
+      "date": "2027-01-01"
+    },
+    {
       "instance": "simlayout/sl-rcs42-J-total",
       "title": "JUPITER, 42-qubit circuit total time",
       "result": "10.64134 model s",

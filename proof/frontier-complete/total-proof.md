@@ -1,0 +1,78 @@
+# Why the Frontier schedule also minimizes total time
+
+The [exchange argument](proof.md) supplies a verified schedule with total time 17185005107621/1496875000000 model seconds. Write T for that price. Here we rule out a strict improvement even if a schedule spends more than the minimum on communication. As in the exchange argument, single-wire gates may be discarded for the lower bound. The resulting interactions keep their order along each wire. We can ignore any empty stage and omit any kernel containing no interaction. This only reduces cost.
+
+## Reducing the exchange pattern
+
+Let m count widths two through four, k count width five, b count width six and u = m + k + 2b. Throughout, the width of a kernel is recomputed on its retained interactions. Width is at least two on every retained kernel.
+
+The integer component prices in `global-prices.zlib` apply to the whole interaction order without restricting the stage of any component. The checker recomputes the lower price and the cap by width, allowing for all disconnected components of a kernel. It enumerates every count triple with
+
+    m K(2) + k K(5) + b K(6) ≤ T − minimum communication.
+
+As K(6) ≥ 2 K(2), u cannot exceed the right side divided by K(2). The projection argument below also gives u ≥ 65. After the price tests the least remaining kernel lower bound is 4431819429829/1496875000000. Hence the communication budget for any strict improvement is less than 398537052431/46777343750.
+
+Use p for the number of exchanges moving at least one network position. The [marked-chain test](simlayout/syndrome/jupiter/proof.md) gives p ≥ 3, at least fourteen network-position changes in total, and a lower bound of 5, 5, 7 changes respectively if p = 3. The cost of seven network exchanges exceeds the budget. With six, at least one must change more than one network position, which also costs too much.
+
+For p = 4, 5, enumerate the nondecreasing lists of network change counts with sum at least fourteen. Price each change count at the cheapest choice of device bits. This excludes all p = 5 plans and all p = 4 plans with at least one additional device-only exchange. If there are four exchanges total, the two smallest counts of changed positions of either kind must sum to at least four. Otherwise merging the stages across these two boundaries leaves three stages with at least seven unchanged nonlocal wires each. This remains true for adjacent boundaries, so the chain test forbids the merge. Enumerating the surviving counts gives at least 1665767703/195312500 model seconds for these four exchanges.
+
+For p = 3 the network-only cost bound excludes two or more device-only exchanges. It also excludes one device-only exchange unless that exchange moves only the cheapest device bit. In that last case the seven network positions and the other two device positions stay fixed between successive network exchanges. Apply the nine-wire chain test to those positions. The first and last network exchanges must change all nine, and the middle one must change at least seven. With the device-only exchange the cost is at least 834789083/97656250. This also exceeds the budget.
+
+There must therefore be exactly three exchanges. The outer two change every nonlocal position and the middle one can leave at most two unchanged. If two stay unchanged, moving those stationary wires into network slots gives the same stage eligibility at minimum communication. The exchange proof already excludes every kernel price that could improve T in this case. For one stationary position, the minimum communication is 13207563493/1562500000. With no stationary position it is 13234749669/1562500000. Under the strict total-time budget, the unrestricted count test leaves the following possibilities.
+
+| Stationary positions | Count triples | Necessary conditions |
+|---|---:|---|
+| One | 89 | u ≤ 66 |
+| Zero | 51 | u = 65, or u = 66 with m ≥ 7 |
+
+In particular, in the second row any strict improvement must have u − m/7 ≤ 65.
+
+## Generating the stage windows
+
+The exchange proof defines the greedy prefix L, reverse suffix R and four interaction eligibility masks. The extension uses a relaxation. For each side keep only inclusion-maximal greedy masks obtainable by blocking ten wires. The greedy mask of a set of blocked wires equals the intersection of the masks for individual blocked wires, since failure of an interaction is witnessed by a chain starting at some blocked wire. The same argument runs backwards. A dynamic program considers wires in order, keeping an antichain at each selected wire count from zero through ten. Intersecting with another mask preserves inclusion, so pruning covered masks cannot lose a maximal outcome. Replacing an outer mask by a larger one only broadens the allowed middle stages. We may then relax disjointness of the two outer blocked sets from their immediate neighbors.
+
+For a chosen L and R, apply the chain test on the remaining interactions to the middle blocked sets B and C. Each candidate wire outside their prescribed intersection must have enough compatible partners on the opposite side, excluding itself. Delete candidates failing this test until stable, then enumerate the smaller side and every compatible selection on the other side. Each resulting route gives a window tuple. The tuple is a relaxation that retains every interaction in every stage it might occupy. The function `windows2` extends prefixes and suffixes using the first or last unprocessed interaction of each blocked wire and its descendants or ancestors. The [exchange proof](proof.md) gives the equivalent greedy construction.
+
+With one stationary wire the chain and reflection checks leave wires 35, 36 and 41. For each such wire q the chain test on the first blocked set, q and the last blocked set restricts the outer choices. Each allowed first wire needs ten compatible last wires and conversely. The enumeration gives 2,464 distinct windows, covered by 1,264 representatives.
+
+Without a stationary wire the outer masks range over 27,570 prefixes and 74,074 suffixes. The checker screens pairs in both directions before enumerating the middle choices. For fixed L, track the sources of increasing chains ending on each wire in the complement of L. When more than 32 sources can reach an interaction, some source must lie in every possible ten-wire set B. If a target wire of this interaction belongs to C, the interaction must therefore lie in R. Otherwise the chain from B avoids R entirely because R is a suffix, contradicting middle-stage feasibility. Record the first such interaction per target. Keep only suffixes compatible with at least ten possible targets, counting all wires with no recorded interaction. Repeat in reverse. A bitwise counter performs the same threshold test across the whole list of opposite masks. The row reflection preserves the order and permits one orientation of each pair. This leaves 9,870 pairs to inspect. Exact middle compatibility leaves 418 pairs and 378,008 middle choices giving 129,822 distinct windows.
+
+## One stationary wire
+
+Here the checker uses the [exchange proof's half-stage prices](proof.md). The 1,754 first-stage assignments and 2,415 last-stage assignments get two integer price records each. For each record let S be the maximum of the caps for widths two through five and the ceiling of half the cap for width six. Let d be S minus the largest cap for widths two through four. If p is the sum of contact prices less clique tolls, then p ≤ u S − m d. Take the least nonnegative u satisfying all p ≤ u S. At that u bound m by u and by every floor((u S − p)/d) with d at least 7% of S. Use b ≤ floor(u/2). As in the exchange argument, increasing u by one costs more than fifteen additional narrow discounts and one extra six-wire discount. The lower price at this least u therefore remains valid at every larger u.
+
+The disjoint decomposition covers 477,082 middle prefixes. The two interior stages use 295 and 181 checked price records respectively. After screening, 26 prefixes survive with 62 left choices and 28 right choices. For each of the six surviving suffix masks, subtract from the strict budget the best lower price of the entire left half and the lower price of the right interior, taking the largest resulting suffix budget over all its occurrences. The checker exhausts all 11 cheaper suffix histograms in 6,100 search nodes. None is feasible.
+
+## Projection and price bounds for full exchanges
+
+Partition each kernel into connected components as in the exchange proof. For the calculation with no stationary wire, charge widths two through four 6/7 of a unit, width five one unit and width six two units. This sums to u − m/7. Every connected six can be replaced in its stage by a legal prefix and suffix of width at most five. Choose a wire and move all its interactions and their descendants within the component to the suffix. The checker finds a choice for every connected six. A disconnected six uses components of sizes 4 + 2, 3 + 3 or 2 + 2 + 2, each arrangement fitting in two units. This yields a sequence of connected rows of width at most five, ordered feasibly within each stage. For this discounted calculation there are 8,572 possible rows.
+
+Some checks use a second representation. Split a connected four or five into one extreme interaction and the remainder when the latter uses at most three wires. Then separate any disconnected pieces. The checker verifies the legal ordering and resulting widths of the splits and finds 6,946 rows in this normalized representation. It is used only for auxiliary price inequalities and for the unrestricted lower bound on u. The discounted cap tests keep each four or five intact.
+
+A region is a set of interactions. Intersect the sequence of rows with the region and omit empty intersections. Each partial union is an ideal of the induced order. Give every possible nonempty intersection Q a signed integer price p(Q). The checker computes a minimum price z by dynamic programming on the ideals. Start at price zero on the empty ideal and, for each larger ideal, try all last intersections leaving an ideal remainder. The price sum of any actual sequence is at least z. Independent region inequalities may overlap, and each uses either the original small rows or the normalized rows. In the latter case, the price attributed to a row is the sum over its normalized pieces.
+
+For the unrestricted bound on u, charge one unit to every width up to five and two to a six. The normalized pieces in a single unit consist of one four or five, a two, a three, two twos, or a two and a three. A connected six splits as above. The region prices in `proof64-bound.zlib`, together with interaction prices and clique tolls, give a lower price of 6401144400 with a cap of 100000002 per unit. This is strictly more than 64 units.
+
+For the full-exchange price records begin with arbitrary interaction prices. For an immediate predecessor i of j and a cutoff stage s one may add a nonnegative amount to i when it is scheduled by stage s, and subtract the same amount from j when scheduled by that stage. Such adjustments cannot decrease the total because i precedes j. Subtract clique tolls from the rows on which they are assessed and charge each toll once against the global lower bound, as each clique contributes at most one row. Add each region price to the corresponding rows and its minimum z to the lower bound. These operations give stage-dependent row prices whose total is at least an integer L.
+
+Take a positive integer unit price S, with a narrow cap N = floor(6 S/7). In each stage choose nonnegative integer caps a and b for rows of width two and three, with 2a ≤ N, b ≤ N and a + b ≤ S. The caps for widths four and five are N and S. Thus any connected or disconnected original kernel with width at most five pays no more than its charged number of units times S if each selected row respects its cap. The same conclusion holds for sixes by the splits above.
+
+The first test takes S = floor((L − 1)/65). For each stage and row exceeding its cap, exclude from this test all windows allowing that row in that stage. Every remaining window must have u − m/7 strictly above 65.
+
+The second test permits limited cap excess. The record's reference window fixes suitable caps and the smallest integer S covering every row on that reference window. Let h = L − 1 − 65 S. Skip this test if h is negative. Any row charging an excess e > 0 has at least one interaction outside the reference window in its proposed stage. Choose the least such interaction as its label. As each interaction occurs exactly once, the total excess of a schedule is at most the sum over labels of the largest eligible excess with that label. If h = 0 reject all positive excesses. Otherwise reject any single excess above h and charge every other excess ceil(31 e/h). A five-bit accumulator per window marks overflow above 31. Every window without overflow has total excess at most h. On such a window, u − m/7 ≤ 65 would give total price at most 65 S + h = L − 1, a contradiction.
+
+Both tests evaluate eligibility directly against the enumerated windows. The integer price records together must cover the entire window list for the checker to pass. In particular the reference windows supplied with the prices need no assumption of physical realizability.
+
+## Kernel time among schedules tied on total time
+
+The pinned board orders scores first by time and then by kernel time. Suppose the total equals the witness total but kernel time is smaller. Communication must be strictly greater than the witness communication. The kernel lower bound used for the communication budget still applies, since the proposed kernel time is strictly below the witness kernel time. The exclusions of exchange counts other than three use strict inequalities against this budget. The chain argument rules out fewer than three network exchanges. Thus there are exactly three exchanges in such a tie.
+
+[total_tie.py](total_tie.py) checks the remaining arithmetic directly. It lists all exchange prices by number of network positions changed and subset of device positions changed. It considers all triples with repetition, permitting even triples that could never form a valid path. For each sum greater than the witness communication and at most the witness total, subtract that sum from the witness total. A tie with a smaller kernel time requires one of these residual prices.
+
+Every gate is target-only. A kernel of width w therefore has exact price K(w) = Machine.kernel(w,w). Include every width from zero through the cap c, even when a width cannot be realized. Multiply these prices and the residuals by a common denominator. For each choice of counts b for width c and a for width c−1, write B for their combined price. If there are n remaining kernels, every possible price lies in the interval
+
+    [B + n K(0), B + n K(c−2)].
+
+Each such price differs from the left endpoint by a multiple of the greatest common divisor of K(i) − K(0) over 0 ≤ i ≤ c−2. The three counts range over all nonnegative integers for which the left endpoint does not exceed the largest residual. The checker compares every residual in each interval against this divisibility condition.
+
+On Frontier there are 63 distinct single-exchange prices and 433 residuals. Among 28,699 count triples exactly one interval contains a residual. The counts are 41 kernels of width at most four, ten of width five and nine of width six. The difference from the lower endpoint divided by the common step is 3238537/1437, which is not an integer. Thus no schedule tied at total time 17185005107621/1496875000000 can improve on kernel time 4578131763293/1496875000000.

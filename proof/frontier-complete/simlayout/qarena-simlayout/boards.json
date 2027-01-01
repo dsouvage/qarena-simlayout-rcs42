@@ -1,0 +1,3719 @@
+{
+ "version": "demo-v0",
+ "boards": {
+  "tcount": {
+   "title": "T count of GF(2^m) multiplication",
+   "order": [
+    [
+     "r",
+     "min"
+    ]
+   ],
+   "show": [
+    "r"
+   ],
+   "instances": [
+    "mult-2",
+    "mult-3",
+    "mult-4",
+    "mult-5",
+    "mult-6",
+    "mult-7",
+    "mult-8",
+    "mult-9",
+    "mult-10",
+    "mult-16",
+    "mult-32",
+    "mult-163",
+    "mult-233",
+    "mult-283"
+   ],
+   "debug": [
+    "mult-2",
+    "mult-3"
+   ],
+   "cpu_seconds": 600,
+   "mem_mb": 4096,
+   "weekly_limit": 5
+  },
+  "andcount": {
+   "title": "Bilinear rank of GF(2^m) multiplication",
+   "order": [
+    [
+     "r",
+     "min"
+    ],
+    [
+     "xor",
+     "min"
+    ]
+   ],
+   "show": [
+    "r",
+    "xor"
+   ],
+   "instances": [
+    "mult-2",
+    "mult-3",
+    "mult-4",
+    "mult-5",
+    "mult-6",
+    "mult-7",
+    "mult-8",
+    "mult-9",
+    "mult-10",
+    "mult-16",
+    "mult-32",
+    "mult-163",
+    "mult-233",
+    "mult-283"
+   ],
+   "debug": [
+    "mult-2",
+    "mult-3"
+   ],
+   "cpu_seconds": 300,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "stabrank": {
+   "title": "Stabilizer rank of magic states",
+   "order": [
+    [
+     "r",
+     "min"
+    ]
+   ],
+   "show": [
+    "r",
+    "log2r_over_m"
+   ],
+   "instances": [
+    "T-1",
+    "T-2",
+    "T-3",
+    "T-4",
+    "T-5",
+    "T-6",
+    "T-7",
+    "T-8",
+    "T-9",
+    "T-10",
+    "T-11",
+    "T-12",
+    "T-13",
+    "T-14",
+    "CCZ-1",
+    "CCZ-2",
+    "CCZ-3",
+    "CCZ-4",
+    "face-1",
+    "face-2",
+    "face-3",
+    "face-4",
+    "face-5",
+    "face-6",
+    "face-7",
+    "face-8",
+    "face-9",
+    "face-10",
+    "face-11",
+    "face-12",
+    "face-13",
+    "face-14",
+    "sqrtT-1",
+    "sqrtT-2",
+    "sqrtT-3",
+    "sqrtT-4",
+    "sqrtT-5",
+    "sqrtT-6",
+    "sqrtT-7",
+    "sqrtT-8",
+    "sqrtT-9",
+    "sqrtT-10",
+    "sqrtT-11",
+    "sqrtT-12",
+    "sqrtT-13",
+    "sqrtT-14",
+    "CS-1",
+    "CS-2",
+    "CS-3",
+    "CS-4",
+    "CS-5",
+    "CS-6",
+    "CS-7",
+    "cat-2",
+    "cat-3",
+    "cat-4",
+    "cat-5",
+    "cat-6",
+    "cat-7",
+    "cat-8",
+    "cat-9",
+    "cat-10",
+    "cat-11",
+    "cat-12",
+    "cat-13",
+    "cat-14",
+    "C3Z-1",
+    "C3Z-2",
+    "C3Z-3"
+   ],
+   "debug": [
+    "T-1",
+    "T-2",
+    "T-3",
+    "T-4",
+    "T-5",
+    "T-6",
+    "face-1",
+    "face-2",
+    "face-3",
+    "face-4",
+    "face-5",
+    "face-6",
+    "sqrtT-1",
+    "sqrtT-2",
+    "sqrtT-3",
+    "sqrtT-4",
+    "sqrtT-5",
+    "CS-1",
+    "CS-2",
+    "cat-2",
+    "cat-3",
+    "cat-4",
+    "cat-5",
+    "cat-6",
+    "C3Z-1"
+   ],
+   "cpu_seconds": 1800,
+   "mem_mb": 8192,
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "qldpc": {
+   "title": "Weight-6 qLDPC codes at certified distance",
+   "order": [
+    [
+     "k",
+     "max"
+    ],
+    [
+     "n",
+     "min"
+    ],
+    [
+     "maxdeg",
+     "min"
+    ]
+   ],
+   "show": [
+    "k",
+    "n",
+    "d_target",
+    "kd2_over_n",
+    "maxdeg"
+   ],
+   "instances": [
+    "r72",
+    "r108",
+    "r144",
+    "r288",
+    "r16"
+   ],
+   "debug": [
+    "r16"
+   ],
+   "distance_tiers": true,
+   "cpu_seconds": 2000,
+   "wall_seconds": 7200,
+   "mem_mb": 2048,
+   "distance": {
+    "cluster_cpu_seconds": 43800,
+    "cluster_wall_seconds": 259200,
+    "cluster_mem_mb": 2048,
+    "cert_cpu_seconds": 900,
+    "cert_wall_seconds": 2400,
+    "cert_mem_mb": 4096,
+    "sat_cpu_seconds": 6000,
+    "sat_wall_seconds": 9000,
+    "sat_mem_mb": 6144
+   },
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "tnc": {
+   "title": "Contraction cost of random-circuit amplitudes and OTOC echoes",
+   "order": [
+    [
+     "mults",
+     "min"
+    ]
+   ],
+   "show": [
+    "mults",
+    "log10_mults",
+    "peak_log2"
+   ],
+   "instances": [
+    "syc-12-cap30",
+    "syc-14-cap30",
+    "syc-16-cap30",
+    "syc-18-cap30",
+    "syc-20-cap30",
+    "syc-20-cap35",
+    "syc-20-b21-cap32",
+    "rcs67-m12-cap30",
+    "rcs67-m16-cap30",
+    "rcs67-m20-cap42",
+    "rcs67-m24-cap48",
+    "rcs67-m32-cap54",
+    "rcs70-m16-cap30",
+    "rcs70-m20-cap42",
+    "rcs70-m24-cap48",
+    "rcs70p-m26-cap42",
+    "h2-d8-cap30",
+    "h2-d10-cap30",
+    "h2-d12-cap36",
+    "h2-d14-cap42",
+    "h2-d16-cap44",
+    "h2-d18-cap48",
+    "h2-d20-cap48",
+    "z3-m16-cap30",
+    "z3-m20-cap36",
+    "z3-m24-cap42",
+    "z3-m32-cap50",
+    "z3-m32-cap56",
+    "hel-d12-cap48",
+    "hel-d26-cap62",
+    "nighthawk61-m36-cap48",
+    "otoc40-m22-cap50",
+    "otoc65-m23-cap33",
+    "otoc65-m23-proj45-cap33",
+    "lgt49-t2-cap33",
+    "lgt49-t4-cap33",
+    "tiny-ring4-cap5",
+    "tiny-k4-cap5",
+    "tiny-ring4-b2-cap5"
+   ],
+   "debug": [
+    "tiny-ring4-cap5",
+    "tiny-k4-cap5",
+    "tiny-ring4-b2-cap5"
+   ],
+   "cpu_seconds": 120,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "emitter": {
+   "title": "Fewest emitter-emitter gates for photonic graph states (emitter-graph)",
+   "order": [
+    [
+     "ee_gates",
+     "min"
+    ],
+    [
+     "emitters",
+     "min"
+    ]
+   ],
+   "show": [
+    "ee_gates",
+    "emitters"
+   ],
+   "instances": [
+    "grid-2x3",
+    "grid-3x3",
+    "grid-4x4",
+    "grid-6x6",
+    "grid-8x8",
+    "grid-12x12",
+    "grid-16x16",
+    "tree-2x3",
+    "tree-2x4",
+    "tree-3x3",
+    "tree-3x4",
+    "tree-2x7",
+    "rep-4",
+    "rep-6",
+    "rep-8",
+    "rep-12",
+    "rep-16",
+    "rep-32",
+    "rep-64",
+    "rep-128",
+    "grid-2x3-wide",
+    "grid-3x3-wide",
+    "grid-4x4-wide",
+    "grid-6x6-wide",
+    "grid-8x8-wide",
+    "tree-2x3-wide",
+    "tree-2x4-wide",
+    "tree-3x3-wide",
+    "rep-4-wide",
+    "rep-6-wide",
+    "rep-8-wide",
+    "rep-12-wide",
+    "rep-16-wide"
+   ],
+   "debug": [
+    "rep-4",
+    "rep-6",
+    "rep-8",
+    "rep-12",
+    "rep-16",
+    "rep-32",
+    "rep-64",
+    "rep-128",
+    "grid-2x3-wide",
+    "grid-3x3-wide",
+    "grid-4x4-wide",
+    "grid-6x6-wide",
+    "grid-8x8-wide",
+    "tree-2x3-wide",
+    "tree-2x4-wide",
+    "tree-3x3-wide",
+    "rep-4-wide",
+    "rep-6-wide",
+    "rep-8-wide",
+    "rep-12-wide",
+    "rep-16-wide"
+   ],
+   "cpu_seconds": 300,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "ftprep": {
+   "title": "Fault-tolerant preparation of encoded |0> (ft-stateprep)",
+   "order": [
+    [
+     "cost",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ],
+    [
+     "cx",
+     "min"
+    ]
+   ],
+   "show": [
+    "cost",
+    "ancillas",
+    "cx",
+    "p_accept_lower",
+    "locations"
+   ],
+   "rational": [
+    "cost",
+    "p_accept_lower"
+   ],
+   "instances": [
+    "steane7-t1",
+    "color17-t2",
+    "color19-t2",
+    "helix20-t2",
+    "bga24-t2",
+    "surface25-t2",
+    "golay23-t3",
+    "color31-t3",
+    "color37-t3",
+    "surface49-t3",
+    "bh49-t2",
+    "surface9-t1",
+    "shor9-t1",
+    "rm15-t1"
+   ],
+   "debug": [
+    "steane7-t1"
+   ],
+   "cpu_seconds": 1800,
+   "mem_mb": 2048,
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "constadd": {
+   "title": "Fewest Toffoli gates for modular constant addition (constant-add)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "gates",
+    "ancillas"
+   ],
+   "instances": [
+    "add06-2b-a3",
+    "cadd06-2b-a3",
+    "add12-9b7-a3",
+    "cadd12-9b7-a3",
+    "add20-d6b5b-a1",
+    "cadd20-d6b5b-a1",
+    "add20-d6b5b-a3",
+    "cadd20-d6b5b-a3",
+    "add20-d6b5b-a10",
+    "cadd20-d6b5b-a10",
+    "add12-945-a3",
+    "cadd12-945-a3",
+    "add12-c29-a3",
+    "cadd12-c29-a3",
+    "add20-a308d-a3",
+    "cadd20-a308d-a3",
+    "add20-e638d-a3",
+    "cadd20-e638d-a3"
+   ],
+   "debug": [
+    "add06-2b-a3",
+    "cadd06-2b-a3"
+   ],
+   "cpu_seconds": 300,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "catldpc": {
+   "title": "Local phase-flip codes for cat qubits (cat-ldpc)",
+   "order": [
+    [
+     "efficiency",
+     "max"
+    ],
+    [
+     "n",
+     "min"
+    ],
+    [
+     "maxdeg",
+     "min"
+    ]
+   ],
+   "show": [
+    "efficiency",
+    "k",
+    "d",
+    "n",
+    "maxdeg"
+   ],
+   "rational": [
+    "efficiency"
+   ],
+   "instances": [
+    "n016-grid4x4",
+    "n064-grid8x8",
+    "n192-grid12x16",
+    "n256-grid16x24",
+    "n429-grid60x8"
+   ],
+   "debug": [
+    "n016-grid4x4"
+   ],
+   "cpu_seconds": 300,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "catldpck": {
+   "title": "Most logical qubits at the required distance, local phase-flip codes for cat qubits (cat-ldpc-k)",
+   "order": [
+    [
+     "k",
+     "max"
+    ],
+    [
+     "n",
+     "min"
+    ],
+    [
+     "maxdeg",
+     "min"
+    ]
+   ],
+   "show": [
+    "k",
+    "d",
+    "n",
+    "maxdeg",
+    "efficiency"
+   ],
+   "rational": [
+    "efficiency"
+   ],
+   "instances": [
+    "n016-grid4x4",
+    "n064-grid8x8",
+    "n192-grid12x16",
+    "n256-grid16x24",
+    "n429-grid60x8"
+   ],
+   "debug": [
+    "n016-grid4x4"
+   ],
+   "cpu_seconds": 300,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "qldpcopen": {
+   "title": "Most efficient weight-6 qLDPC codes, k d^2 / n (qldpc-open)",
+   "order": [
+    [
+     "efficiency",
+     "max"
+    ],
+    [
+     "n",
+     "min"
+    ],
+    [
+     "maxdeg",
+     "min"
+    ]
+   ],
+   "show": [
+    "efficiency",
+    "k",
+    "d",
+    "n",
+    "maxdeg"
+   ],
+   "rational": [
+    "efficiency"
+   ],
+   "instances": [
+    "n144",
+    "n288",
+    "n512",
+    "n32"
+   ],
+   "debug": [
+    "n32"
+   ],
+   "distance_tiers": true,
+   "cpu_seconds": 2000,
+   "wall_seconds": 7200,
+   "mem_mb": 2048,
+   "distance": {
+    "cluster_cpu_seconds": 43800,
+    "cluster_wall_seconds": 259200,
+    "cluster_mem_mb": 2048,
+    "cert_cpu_seconds": 900,
+    "cert_wall_seconds": 2400,
+    "cert_mem_mb": 4096,
+    "sat_cpu_seconds": 6000,
+    "sat_wall_seconds": 9000,
+    "sat_mem_mb": 6144
+   },
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "mcz": {
+   "title": "Fewest T gates for a measurement-assisted multi-controlled-Z (measured-mcz)",
+   "order": [
+    [
+     "t",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ]
+   ],
+   "show": [
+    "t",
+    "gates",
+    "ancillas"
+   ],
+   "instances": [
+    "mcz3-a1",
+    "mcz4-a1",
+    "mcz5-a1",
+    "mcz5-a2",
+    "mcz6-a1",
+    "mcz6-a2",
+    "mcz6-a3",
+    "mcz7-a4"
+   ],
+   "debug": [
+    "mcz3-a1",
+    "mcz4-a1"
+   ],
+   "cpu_seconds": 300,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "qrom": {
+   "title": "Fewest Toffoli gates for coherent table lookup (qrom)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "gates",
+    "ancillas"
+   ],
+   "instances": [
+    "gray2-a1",
+    "pair08-b16-small",
+    "pair08-b16-wide",
+    "pair12-b32-small",
+    "pair12-b32-wide",
+    "pair16-b16-small",
+    "pair16-b16-wide",
+    "su3-addr-t6",
+    "su3-addr-t6-small",
+    "gray2-a1-mx",
+    "pair08-b16-small-mx",
+    "pair08-b16-wide-mx",
+    "pair12-b32-small-mx",
+    "pair12-b32-wide-mx",
+    "pair16-b16-small-mx",
+    "pair16-b16-wide-mx",
+    "su3-addr-t6-mx",
+    "su3-addr-t6-small-mx"
+   ],
+   "debug": [
+    "gray2-a1",
+    "gray2-a1-mx"
+   ],
+   "cpu_seconds": 600,
+   "mem_mb": 2048,
+   "weekly_limit": 5
+  },
+  "fermion": {
+   "title": "Lowest-weight fermion-to-qubit encodings for a Hubbard workload (fermion-workload)",
+   "order": [
+    [
+     "weight",
+     "min"
+    ],
+    [
+     "maxweight",
+     "min"
+    ]
+   ],
+   "show": [
+    "weight",
+    "maxweight"
+   ],
+   "instances": [
+    "hub2x2",
+    "hub2x4",
+    "hub4x4",
+    "hub4x8",
+    "hub8x8",
+    "hub16x16",
+    "hub32x32"
+   ],
+   "debug": [
+    "hub2x2",
+    "hub2x4"
+   ],
+   "cpu_seconds": 180,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "flagcheck": {
+   "title": "Fewest CNOTs for a flagged weight-w parity check (flag-check)",
+   "order": [
+    [
+     "cx",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ],
+    [
+     "measurements",
+     "min"
+    ]
+   ],
+   "show": [
+    "cx",
+    "ancillas",
+    "measurements"
+   ],
+   "instances": [
+    "z04-t2-a2",
+    "z06-t2-a3",
+    "z08-t2-a4",
+    "z12-t2-a5",
+    "z16-t2-a5",
+    "z06-t1-a2"
+   ],
+   "debug": [
+    "z04-t2-a2",
+    "z06-t2-a3",
+    "z06-t1-a2"
+   ],
+   "cpu_seconds": 120,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "distill": {
+   "max_artifact_bytes": 65536,
+   "title": "Eight-output T-state distillation codes, seven-output debug cells, two-CCZ cells (distillation-code)",
+   "order": [
+    [
+     "cost",
+     "min"
+    ],
+    [
+     "q_bad",
+     "min"
+    ],
+    [
+     "n",
+     "min"
+    ],
+    [
+     "rank",
+     "min"
+    ]
+   ],
+   "show": [
+    "cost",
+    "q_bad",
+    "n",
+    "rank"
+   ],
+   "rational": [
+    "cost",
+    "q_bad"
+   ],
+   "instances": [
+    "tri96-k7-p1000",
+    "tri96-k7-p100",
+    "tri96-k8-p1000",
+    "tri96-k8-p100",
+    "tri96-k1-p1000",
+    "tri96-k1-p100",
+    "tri96-k2-p1000",
+    "tri96-k2-p100",
+    "tri96-k4-p1000",
+    "tri96-k4-p100",
+    "tri96-k1-d5-p100",
+    "tri96-ccz2-p1000",
+    "tri96-ccz2-p100"
+   ],
+   "debug": [
+    "tri96-k7-p1000",
+    "tri96-k7-p100",
+    "tri96-k1-p1000",
+    "tri96-k1-p100"
+   ],
+   "cpu_seconds": 180,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "cubict": {
+   "title": "Fewest noisy T states for one T state with cubic error suppression, by one stabilizer projection (cubic-t)",
+   "order": [
+    [
+     "inputs",
+     "min"
+    ]
+   ],
+   "show": [
+    "inputs",
+    "acceptance",
+    "output_error"
+   ],
+   "instances": [
+    "t-cubic-p1000",
+    "t-identity-debug",
+    "t-nine-debug"
+   ],
+   "debug": [
+    "t-identity-debug",
+    "t-nine-debug"
+   ],
+   "max_artifact_bytes": 65536,
+   "cpu_seconds": 30,
+   "mem_mb": 128,
+   "daily_limit": 3
+  },
+  "ecdlp": {
+   "paused": true,
+   "accept_submissions": false,
+   "verifier_offline": true,
+   "title": "Fewest Toffoli gates for 12-bit elliptic-curve point-addition kernels (ecdlp-pointadd)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "gates",
+    "ancillas"
+   ],
+   "instances": [
+    "ec11-offset",
+    "ec11-quantum",
+    "ec11-offset-plane",
+    "ec251-offset",
+    "ec251-quantum",
+    "ec251-offset-plane",
+    "ec4093-offset",
+    "ec4093-quantum",
+    "ec4093-offset-plane"
+   ],
+   "debug": [
+    "ec11-offset",
+    "ec11-quantum",
+    "ec11-offset-plane",
+    "ec251-offset",
+    "ec251-quantum",
+    "ec251-offset-plane",
+    "ec4093-offset"
+   ],
+   "cpu_seconds": 900,
+   "mem_mb": 2048,
+   "weekly_limit": 5
+  },
+  "pnet": {
+   "max_artifact_bytes": 16777216,
+   "instance_max_artifact_bytes": {
+    "pn-parity3": 2097152,
+    "pn-hub4": 2097152,
+    "pn-hub6": 2097152,
+    "pn-hub8": 2097152,
+    "pn-uccsd-h4": 2097152,
+    "pn-uccsd-lih": 2097152
+   },
+   "title": "Fewest CX gates for a Trotter step of Pauli rotations (pauli-network)",
+   "order": [
+    [
+     "cx",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ]
+   ],
+   "show": [
+    "cx",
+    "gates"
+   ],
+   "instances": [
+    "pn-parity3",
+    "pn-hub4",
+    "pn-hub6",
+    "pn-hub8",
+    "pn-uccsd-h4",
+    "pn-uccsd-lih",
+    "pn-hub16",
+    "pn-hub24",
+    "pn-hub32",
+    "pn-labs32",
+    "pn-labs40",
+    "pn-labs64",
+    "pn-labs18",
+    "pn-hamlib-na2"
+   ],
+   "debug": [
+    "pn-parity3",
+    "pn-labs18"
+   ],
+   "cpu_seconds": 30,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "decoder": {
+   "title": "QEC decoder accuracy on circuit-level memory experiments (qec-decoder)",
+   "order": [
+    [
+     "errors",
+     "min"
+    ]
+   ],
+   "show": [
+    "errors",
+    "ler_shot",
+    "ler_round"
+   ],
+   "rational": [
+    "ler_shot",
+    "ler_round"
+   ],
+   "instances": [
+    "surface9-si1000-v1-dev",
+    "bb72-bravyi-v1-dev",
+    "bb144-bravyi-v1-dev",
+    "color7-uniform-v1-dev",
+    "honeycomb8-em3-v1-dev",
+    "surface9-si1000-v1",
+    "bb72-bravyi-v1",
+    "bb144-bravyi-v1",
+    "color7-uniform-v1",
+    "honeycomb8-em3-v1",
+    "surface5-si1000-p2e-3-v1",
+    "surface5-si1000-p3e-3-v1",
+    "surface5-si1000-p4e-3-v1",
+    "surface7-si1000-p2e-3-v1",
+    "surface7-si1000-p3e-3-v1",
+    "surface7-si1000-p4e-3-v1",
+    "surface9-si1000-p2e-3-v1",
+    "surface9-si1000-p4e-3-v1",
+    "surface5-uniform-p2e-3-v1",
+    "surface5-uniform-p2p5e-3-v1",
+    "surface5-uniform-p3e-3-v1",
+    "surface7-uniform-p2e-3-v1",
+    "surface7-uniform-p2p5e-3-v1",
+    "surface7-uniform-p3e-3-v1",
+    "surface9-uniform-p2e-3-v1",
+    "surface9-uniform-p2p5e-3-v1",
+    "surface9-uniform-p3e-3-v1",
+    "bb72-bravyi-p2e-3-v1",
+    "bb72-bravyi-p4e-3-v1",
+    "bb90-bravyi-p3e-3-v1",
+    "bb90-bravyi-p4e-3-v1",
+    "bb90-bravyi-p5e-3-v1",
+    "bb108-bravyi-p3e-3-v1",
+    "bb108-bravyi-p4e-3-v1",
+    "bb108-bravyi-p5e-3-v1",
+    "bb144-bravyi-p3e-3-v1",
+    "bb144-bravyi-p5e-3-v1",
+    "bb288-bravyi-p4p5e-3-v1",
+    "bb288-bravyi-p5e-3-v1",
+    "bb288-bravyi-p5p5e-3-v1",
+    "color5-uniform-p1p5e-3-v1",
+    "color5-uniform-p2e-3-v1",
+    "color5-uniform-p2p5e-3-v1",
+    "color7-uniform-p1p5e-3-v1",
+    "color7-uniform-p2p5e-3-v1",
+    "color9-uniform-p1p5e-3-v1",
+    "color9-uniform-p2e-3-v1",
+    "color9-uniform-p2p5e-3-v1",
+    "honeycomb8-em3-p1p25e-2-v1",
+    "honeycomb8-em3-p1p5e-2-v1",
+    "honeycomb12-em3-p1e-2-v1",
+    "honeycomb12-em3-p1p25e-2-v1",
+    "honeycomb12-em3-p1p5e-2-v1",
+    "honeycomb16-em3-p1p25e-2-v1",
+    "honeycomb16-em3-p1p5e-2-v1",
+    "surface5-si1000-p2e-3-v1-dev",
+    "surface5-si1000-p3e-3-v1-dev",
+    "surface5-si1000-p4e-3-v1-dev",
+    "surface7-si1000-p2e-3-v1-dev",
+    "surface7-si1000-p3e-3-v1-dev",
+    "surface7-si1000-p4e-3-v1-dev",
+    "surface9-si1000-p2e-3-v1-dev",
+    "surface9-si1000-p4e-3-v1-dev",
+    "surface5-uniform-p2e-3-v1-dev",
+    "surface5-uniform-p2p5e-3-v1-dev",
+    "surface5-uniform-p3e-3-v1-dev",
+    "surface7-uniform-p2e-3-v1-dev",
+    "surface7-uniform-p2p5e-3-v1-dev",
+    "surface7-uniform-p3e-3-v1-dev",
+    "surface9-uniform-p2e-3-v1-dev",
+    "surface9-uniform-p2p5e-3-v1-dev",
+    "surface9-uniform-p3e-3-v1-dev",
+    "bb72-bravyi-p2e-3-v1-dev",
+    "bb72-bravyi-p4e-3-v1-dev",
+    "bb90-bravyi-p3e-3-v1-dev",
+    "bb90-bravyi-p4e-3-v1-dev",
+    "bb90-bravyi-p5e-3-v1-dev",
+    "bb108-bravyi-p3e-3-v1-dev",
+    "bb108-bravyi-p4e-3-v1-dev",
+    "bb108-bravyi-p5e-3-v1-dev",
+    "bb144-bravyi-p3e-3-v1-dev",
+    "bb144-bravyi-p5e-3-v1-dev",
+    "bb288-bravyi-p4p5e-3-v1-dev",
+    "bb288-bravyi-p5e-3-v1-dev",
+    "bb288-bravyi-p5p5e-3-v1-dev",
+    "color5-uniform-p1p5e-3-v1-dev",
+    "color5-uniform-p2e-3-v1-dev",
+    "color5-uniform-p2p5e-3-v1-dev",
+    "color7-uniform-p1p5e-3-v1-dev",
+    "color7-uniform-p2p5e-3-v1-dev",
+    "color9-uniform-p1p5e-3-v1-dev",
+    "color9-uniform-p2e-3-v1-dev",
+    "color9-uniform-p2p5e-3-v1-dev",
+    "honeycomb8-em3-p1p25e-2-v1-dev",
+    "honeycomb8-em3-p1p5e-2-v1-dev",
+    "honeycomb12-em3-p1e-2-v1-dev",
+    "honeycomb12-em3-p1p25e-2-v1-dev",
+    "honeycomb12-em3-p1p5e-2-v1-dev",
+    "honeycomb16-em3-p1p25e-2-v1-dev",
+    "honeycomb16-em3-p1p5e-2-v1-dev",
+    "dl-gross-r2-p8a5e5",
+    "dl-gross-r2-p6a5e3",
+    "dl-gross-r2-p8a5e5-dev",
+    "dl-gross-r2-p6a5e3-dev",
+    "bb144-priortilt-p3e-3-v1",
+    "bb144-priortilt-p3e-3-v1-dev",
+    "bb144-priortilt-p3e-3-v2",
+    "bb144-priortilt-p3e-3-v2-dev",
+    "bb70-abstain-p3e-3-v1",
+    "bb70-abstain-p3e-3-v1-dev",
+    "bb144-codecoder-p4e-3-v1",
+    "bb144-codecoder-p4e-3-v1-dev",
+    "bb288-heron-r36-s1p0-v1",
+    "bb288-heron-r36-s1p0-v1-dev",
+    "bb144-heron-r36-s1p0-v1",
+    "bb144-heron-r36-s1p0-v1-dev",
+    "bb144-heron-r60-s1p0-v1",
+    "bb144-heron-r60-s1p0-v1-dev",
+    "bb144-heron-r60-s0p55-v1",
+    "bb144-heron-r60-s0p55-v1-dev",
+    "bb144-heron-r60-s0p60-v1",
+    "bb144-heron-r60-s0p60-v1-dev",
+    "bb288-heron-r36-s0p55-v1",
+    "bb288-heron-r36-s0p55-v1-dev",
+    "bb756-heron-r18-s0p55-v1",
+    "bb756-heron-r18-s0p55-v1-dev"
+   ],
+   "debug": [
+    "surface9-si1000-v1-dev",
+    "bb72-bravyi-v1-dev",
+    "bb144-bravyi-v1-dev",
+    "color7-uniform-v1-dev",
+    "honeycomb8-em3-v1-dev",
+    "surface5-si1000-p2e-3-v1-dev",
+    "surface5-si1000-p3e-3-v1-dev",
+    "surface5-si1000-p4e-3-v1-dev",
+    "surface7-si1000-p2e-3-v1-dev",
+    "surface7-si1000-p3e-3-v1-dev",
+    "surface7-si1000-p4e-3-v1-dev",
+    "surface9-si1000-p2e-3-v1-dev",
+    "surface9-si1000-p4e-3-v1-dev",
+    "surface5-uniform-p2e-3-v1-dev",
+    "surface5-uniform-p2p5e-3-v1-dev",
+    "surface5-uniform-p3e-3-v1-dev",
+    "surface7-uniform-p2e-3-v1-dev",
+    "surface7-uniform-p2p5e-3-v1-dev",
+    "surface7-uniform-p3e-3-v1-dev",
+    "surface9-uniform-p2e-3-v1-dev",
+    "surface9-uniform-p2p5e-3-v1-dev",
+    "surface9-uniform-p3e-3-v1-dev",
+    "bb72-bravyi-p2e-3-v1-dev",
+    "bb72-bravyi-p4e-3-v1-dev",
+    "bb90-bravyi-p3e-3-v1-dev",
+    "bb90-bravyi-p4e-3-v1-dev",
+    "bb90-bravyi-p5e-3-v1-dev",
+    "bb108-bravyi-p3e-3-v1-dev",
+    "bb108-bravyi-p4e-3-v1-dev",
+    "bb108-bravyi-p5e-3-v1-dev",
+    "bb144-bravyi-p3e-3-v1-dev",
+    "bb144-bravyi-p5e-3-v1-dev",
+    "bb288-bravyi-p4p5e-3-v1-dev",
+    "bb288-bravyi-p5e-3-v1-dev",
+    "bb288-bravyi-p5p5e-3-v1-dev",
+    "color5-uniform-p1p5e-3-v1-dev",
+    "color5-uniform-p2e-3-v1-dev",
+    "color5-uniform-p2p5e-3-v1-dev",
+    "color7-uniform-p1p5e-3-v1-dev",
+    "color7-uniform-p2p5e-3-v1-dev",
+    "color9-uniform-p1p5e-3-v1-dev",
+    "color9-uniform-p2e-3-v1-dev",
+    "color9-uniform-p2p5e-3-v1-dev",
+    "honeycomb8-em3-p1p25e-2-v1-dev",
+    "honeycomb8-em3-p1p5e-2-v1-dev",
+    "honeycomb12-em3-p1e-2-v1-dev",
+    "honeycomb12-em3-p1p25e-2-v1-dev",
+    "honeycomb12-em3-p1p5e-2-v1-dev",
+    "honeycomb16-em3-p1p25e-2-v1-dev",
+    "honeycomb16-em3-p1p5e-2-v1-dev",
+    "dl-gross-r2-p8a5e5-dev",
+    "dl-gross-r2-p6a5e3-dev",
+    "bb144-priortilt-p3e-3-v1-dev",
+    "bb144-priortilt-p3e-3-v2-dev",
+    "bb70-abstain-p3e-3-v1-dev",
+    "bb144-codecoder-p4e-3-v1-dev",
+    "bb288-heron-r36-s1p0-v1-dev",
+    "bb144-heron-r36-s1p0-v1-dev",
+    "bb144-heron-r60-s1p0-v1-dev",
+    "bb144-heron-r60-s0p55-v1-dev",
+    "bb144-heron-r60-s0p60-v1-dev",
+    "bb288-heron-r36-s0p55-v1-dev",
+    "bb756-heron-r18-s0p55-v1-dev"
+   ],
+   "cpu_seconds": 15,
+   "wall_seconds": 60,
+   "mem_mb": 512,
+   "max_artifact_bytes": 2097152,
+   "instance_max_artifact_bytes": {
+    "bb144-priortilt-p3e-3-v1": 4194304,
+    "bb144-priortilt-p3e-3-v2": 4194304,
+    "bb70-abstain-p3e-3-v1": 4194304
+   },
+   "closed_cells": {
+    "bb144-priortilt-p3e-3-v1": "bb144-priortilt-p3e-3-v2",
+    "bb144-priortilt-p3e-3-v1-dev": "bb144-priortilt-p3e-3-v2-dev"
+   },
+   "fresh_batches": true,
+   "batch_hours": 168,
+   "open_batches_over": [
+    200000000,
+    1
+   ],
+   "private_keys": true,
+   "file_days": 3,
+   "daily_limit": 15,
+   "daily_instance_limit": 3,
+   "daily_batch_limit": 15,
+   "max_open_batches": 6
+  },
+  "pcover": {
+   "max_artifact_bytes": 262144,
+   "title": "Fewest Pauli measurement settings that cover every 3- or 4-qubit pattern (pauli-cover)",
+   "order": [
+    [
+     "settings",
+     "min"
+    ]
+   ],
+   "show": [
+    "settings"
+   ],
+   "instances": [
+    "pc3-n4",
+    "pc4-n5",
+    "pc3-n40",
+    "pc4-n100",
+    "pc2-n3",
+    "pc2-n20",
+    "pc2-n50",
+    "pc2-n127",
+    "pc3-n20",
+    "pc3-n50",
+    "pc3-n127",
+    "pc2-n1000",
+    "pc2-n10000"
+   ],
+   "debug": [
+    "pc3-n4",
+    "pc4-n5",
+    "pc2-n3"
+   ],
+   "cpu_seconds": 600,
+   "mem_mb": 256,
+   "instance_max_artifact_bytes": {
+    "pc2-n1000": 524288,
+    "pc2-n10000": 4194304
+   },
+   "weekly_limit": 5
+  },
+  "secp": {
+   "paused": true,
+   "accept_submissions": false,
+   "verifier_offline": true,
+   "title": "Fewest qubits × Toffoli gates for secp256k1 point addition, statistically checked (secp256k1-pointadd)",
+   "order": [
+    [
+     "qubit_toffoli",
+     "min"
+    ]
+   ],
+   "show": [
+    "qubit_toffoli",
+    "qubits",
+    "toffoli",
+    "qubits_x_avg"
+   ],
+   "rational": [
+    "sampled_avg_toffoli",
+    "qubits_x_avg"
+   ],
+   "instances": [
+    "secp256k1-generic-classical-v1"
+   ],
+   "debug": [],
+   "cpu_seconds": 900,
+   "mem_mb": 2048,
+   "max_artifact_bytes": 67108864,
+   "verification_kind": "statistical",
+   "daily_limit": 3,
+   "weekly_limit": 5
+  },
+  "ecdfail": {
+   "paused": true,
+   "verifier_offline": true,
+   "title": "Fewest Toffoli gates × qubits for secp256k1 point addition, scored by the ECDSA.fail Rust evaluator (ecdsafail-pointadd)",
+   "accept_submissions": false,
+   "order": [
+    [
+     "upstream_score",
+     "min"
+    ]
+   ],
+   "show": [
+    "upstream_score",
+    "qubits",
+    "toffoli",
+    "static_toffoli"
+   ],
+   "rational": [
+    "avg_toffoli"
+   ],
+   "instances": [
+    "secp256k1-9b27c63"
+   ],
+   "debug": [],
+   "cpu_seconds": 1800,
+   "mem_mb": 12288,
+   "max_artifact_bytes": 67112960,
+   "verification_kind": "statistical",
+   "one_at_a_time": true,
+   "submissions_not_before": "2026-11-18T15:25:00Z",
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "qcells": {
+   "title": "CSS codes in locality and check-weight cells, k d^2 / n (qldpc-cells)",
+   "order": [
+    [
+     "efficiency",
+     "max"
+    ],
+    [
+     "n",
+     "min"
+    ],
+    [
+     "w",
+     "min"
+    ]
+   ],
+   "show": [
+    "efficiency",
+    "k",
+    "d",
+    "n",
+    "w",
+    "maxdeg",
+    "checks"
+   ],
+   "rational": [
+    "efficiency"
+   ],
+   "instances": [
+    "single-w4",
+    "single-w6",
+    "single-w8",
+    "single-w32",
+    "bilayer-w4",
+    "bilayer-w6",
+    "bilayer-w8",
+    "bilayer-w32",
+    "unrestricted-w4",
+    "unrestricted-w6",
+    "unrestricted-w8",
+    "unrestricted-w32"
+   ],
+   "debug": [
+    "single-w4",
+    "bilayer-w4",
+    "unrestricted-w4"
+   ],
+   "distance_tiers": true,
+   "cpu_seconds": 2000,
+   "wall_seconds": 7200,
+   "mem_mb": 2048,
+   "max_artifact_bytes": 2097152,
+   "distance": {
+    "cluster_cpu_seconds": 43800,
+    "cluster_wall_seconds": 259200,
+    "cluster_mem_mb": 2048,
+    "cert_cpu_seconds": 900,
+    "cert_wall_seconds": 2400,
+    "cert_mem_mb": 4096,
+    "sat_cpu_seconds": 6000,
+    "sat_wall_seconds": 9000,
+    "sat_mem_mb": 6144
+   },
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "erasure": {
+   "title": "Most reliable four-qubit memory in twenty qubits under random erasures (erasure-memory)",
+   "order": [
+    [
+     "p_survive",
+     "max"
+    ]
+   ],
+   "show": [
+    "p_loss",
+    "p_survive",
+    "d"
+   ],
+   "rational": [
+    "p_survive",
+    "p_loss"
+   ],
+   "instances": [
+    "em-20-4-p10",
+    "em-5-1-p10"
+   ],
+   "debug": [
+    "em-5-1-p10"
+   ],
+   "max_artifact_bytes": 8192,
+   "cpu_seconds": 60,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "croute": {
+   "title": "Fewest CX gates for routing controlled-phase layers on a square grid (coupler-route)",
+   "order": [
+    [
+     "cx",
+     "min"
+    ],
+    [
+     "two_qubit_depth",
+     "min"
+    ]
+   ],
+   "show": [
+    "cx",
+    "two_qubit_depth"
+   ],
+   "instances": [
+    "cr-path3",
+    "cr64-grid8",
+    "cr144-grid12",
+    "cr256-grid16",
+    "cr1024-grid32",
+    "cr4096-grid64"
+   ],
+   "debug": [
+    "cr-path3"
+   ],
+   "cpu_seconds": 30,
+   "mem_mb": 512,
+   "max_artifact_bytes": 8388608,
+   "instance_max_artifact_bytes": {
+    "cr4096-grid64": 33554432
+   },
+   "daily_limit": 3
+  },
+  "energy": {
+   "title": "Certified lower bounds on the ground energy of spin models (energy-certificate)",
+   "order": [
+    [
+     "neg_bound",
+     "min"
+    ],
+    [
+     "products",
+     "min"
+    ],
+    [
+     "terms",
+     "min"
+    ]
+   ],
+   "show": [
+    "neg_bound",
+    "products",
+    "terms"
+   ],
+   "rational": [
+    "neg_bound"
+   ],
+   "instances": [
+    "dimer2",
+    "triangle3",
+    "chain3",
+    "j1j2-6x6-half",
+    "j1j2-8x8-half",
+    "j1j2-10x10-half",
+    "j1j2-10x10-11of20"
+   ],
+   "debug": [
+    "dimer2",
+    "triangle3",
+    "chain3"
+   ],
+   "cpu_seconds": 120,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "ebit": {
+   "title": "Fewest Bell pairs to run a layered circuit on equal modules (ebit-placement)",
+   "order": [
+    [
+     "bell_pairs",
+     "min"
+    ]
+   ],
+   "show": [
+    "bell_pairs"
+   ],
+   "instances": [
+    "bb144-k36",
+    "bb144-k72",
+    "bb108-k27",
+    "bb108-k54",
+    "bb288-k72",
+    "bb288-k144",
+    "bb360-k90",
+    "ep256-k32",
+    "bb72-k18",
+    "qaoa-miles500-k16",
+    "add64-k16",
+    "qft128-k32",
+    "ep-seg6",
+    "ep-fix6",
+    "ep128-k16",
+    "ep128-k32",
+    "ep256-k64",
+    "ep256-k128"
+   ],
+   "debug": [
+    "bb72-k18",
+    "qaoa-miles500-k16",
+    "add64-k16",
+    "qft128-k32",
+    "ep-seg6",
+    "ep-fix6",
+    "ep128-k16",
+    "ep128-k32",
+    "ep256-k64",
+    "ep256-k128"
+   ],
+   "cpu_seconds": 30,
+   "mem_mb": 256,
+   "max_artifact_bytes": 16384,
+   "daily_limit": 3
+  },
+  "rotbank": {
+   "title": "Fewest T gates for a bank of shared rotations under an exact joint error (rotation-bank)",
+   "order": [
+    [
+     "t",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ]
+   ],
+   "show": [
+    "t",
+    "gates",
+    "ancillas",
+    "attempts"
+   ],
+   "rational": [
+    "t",
+    "gates"
+   ],
+   "rational_int": [
+    "t",
+    "gates"
+   ],
+   "rational_max_log2": 2100,
+   "instances": [
+    "rot4-repeat-a0",
+    "rot4-repeat-a3",
+    "rot4-ring-a3",
+    "rot1-boundary",
+    "rot4-repeat-a3-e10",
+    "rot4-repeat-a3-e30",
+    "rot4-ring-a3-e10",
+    "rot4-ring-a3-e30"
+   ],
+   "max_artifact_bytes": 262144,
+   "debug": [
+    "rot4-repeat-a0",
+    "rot1-boundary"
+   ],
+   "cpu_seconds": 600,
+   "mem_mb": 1024,
+   "weekly_limit": 5
+  },
+  "bloss": {
+   "title": "Fewest photons for a two-mode code that corrects 5, 7 or 9 photon losses exactly (bosonic-loss)",
+   "order": [
+    [
+     "photons",
+     "min"
+    ]
+   ],
+   "show": [
+    "photons"
+   ],
+   "instances": [
+    "two-mode-loss5",
+    "two-mode-loss7",
+    "two-mode-loss9",
+    "two-mode-loss1-debug"
+   ],
+   "debug": [
+    "two-mode-loss1-debug"
+   ],
+   "max_artifact_bytes": 1048576,
+   "cpu_seconds": 180,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "aes": {
+   "paused": true,
+   "accept_submissions": false,
+   "verifier_offline": true,
+   "title": "Fewest Toffoli gates for AES encryption with key expansion, checked exactly (aes-oracle)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "toffoli_depth",
+     "min"
+    ],
+    [
+     "qubits",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "toffoli_depth",
+    "qubits",
+    "gates"
+   ],
+   "instances": [
+    "aes128-exact-wide-v1",
+    "aes128-exact-narrow-v1",
+    "aes192-exact-wide-v1",
+    "aes192-exact-narrow-v1",
+    "aes256-exact-wide-v1",
+    "aes256-exact-narrow-v1"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 67108864,
+   "cpu_seconds": 300,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "aessamp": {
+   "paused": true,
+   "accept_submissions": false,
+   "verifier_offline": true,
+   "title": "Fewest Toffoli gates for AES encryption with key expansion, sampled check (aes-oracle, sampled cells)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "toffoli_depth",
+     "min"
+    ],
+    [
+     "qubits",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "toffoli_depth",
+    "qubits",
+    "gates"
+   ],
+   "instances": [
+    "aes128-sampled-wide-v1",
+    "aes128-sampled-narrow-v1",
+    "aes192-sampled-wide-v1",
+    "aes192-sampled-narrow-v1",
+    "aes256-sampled-wide-v1",
+    "aes256-sampled-narrow-v1"
+   ],
+   "debug": [],
+   "verification_kind": "statistical",
+   "max_artifact_bytes": 67108864,
+   "cpu_seconds": 300,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "resest": {
+   "paused": true,
+   "accept_submissions": false,
+   "verifier_offline": true,
+   "title": "Fewest qubit-days for Shor's algorithm on one secp256k1 key under a frozen cost model (resource-estimate)",
+   "order": [
+    [
+     "rank_qd",
+     "min"
+    ],
+    [
+     "qubit_days",
+     "min"
+    ],
+    [
+     "wall_seconds",
+     "min"
+    ],
+    [
+     "qubits",
+     "min"
+    ]
+   ],
+   "show": [
+    "rank_qd",
+    "qubits",
+    "wall_seconds",
+    "largest_run_qd",
+    "runs",
+    "tier"
+   ],
+   "rational": [
+    "rank_qd",
+    "qubit_days",
+    "wall_seconds",
+    "largest_run_qd",
+    "failure"
+   ],
+   "instances": [
+    "ecdlp-secp256k1-v1",
+    "ecdlp-secp256k1-split-v1"
+   ],
+   "max_artifact_bytes": 4194304,
+   "debug": [],
+   "cpu_seconds": 120,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "opi": {
+   "title": "Most satisfied constraints for Optimal Polynomial Intersection over prime and binary fields and Hermitian curves (opi)",
+   "order": [
+    [
+     "satisfied",
+     "max"
+    ]
+   ],
+   "show": [
+    "satisfied"
+   ],
+   "instances": [
+    "p5-n2",
+    "b4-n2",
+    "h4-n3",
+    "p67-n7",
+    "p67-n32",
+    "p131-n13",
+    "p131-n64",
+    "p257-n26",
+    "p257-n128",
+    "p521-n52",
+    "p521-n256",
+    "p1031-n103",
+    "p1031-n512",
+    "p2153-n215",
+    "p2153-n1024",
+    "b10-n60",
+    "b10-n70",
+    "b10-n80",
+    "b10-n90",
+    "b10-n100",
+    "b12-n60",
+    "b12-n70",
+    "b12-n80",
+    "b12-n90",
+    "b12-n100",
+    "h16-n240",
+    "h16-n280",
+    "h16-n410"
+   ],
+   "max_artifact_bytes": 16384,
+   "debug": [
+    "p5-n2",
+    "b4-n2",
+    "h4-n3"
+   ],
+   "cpu_seconds": 10,
+   "mem_mb": 128,
+   "daily_limit": 3
+  },
+  "logicdec": {
+   "title": "Logical-circuit decoder accuracy on transversal-CNOT surface-code circuits (logic-decoder)",
+   "order": [
+    [
+     "errors",
+     "min"
+    ]
+   ],
+   "show": [
+    "errors",
+    "ler_shot",
+    "ler_round"
+   ],
+   "rational": [
+    "ler_shot",
+    "ler_round"
+   ],
+   "cpu_seconds": 15,
+   "wall_seconds": 60,
+   "mem_mb": 512,
+   "max_artifact_bytes": 2097152,
+   "fresh_batches": true,
+   "batch_hours": 168,
+   "open_batches_over": [
+    200000000,
+    1
+   ],
+   "private_keys": true,
+   "file_days": 3,
+   "instances": [
+    "cnot2-surface7-p9p6e-4-v1-dev",
+    "cnot2-surface9-p1p4e-3-v1-dev",
+    "cnot2-surface11-p1p7e-3-v1-dev",
+    "cnot2-surface13-p1p9e-3-v1-dev",
+    "cnot8-surface7-p3p5e-4-v1-dev",
+    "cnot8-surface9-p5e-4-v1-dev",
+    "cnot8-surface11-p5p9e-4-v1-dev",
+    "cnot2-surface7-p9p6e-4-v1",
+    "cnot2-surface9-p1p4e-3-v1",
+    "cnot2-surface11-p1p7e-3-v1",
+    "cnot2-surface13-p1p9e-3-v1",
+    "cnot8-surface7-p3p5e-4-v1",
+    "cnot8-surface9-p5e-4-v1",
+    "cnot8-surface11-p5p9e-4-v1",
+    "surg2-xx-surface3-p8e-4-v1-dev",
+    "ghz3-half-surface19-p3e-3-v1-dev",
+    "ghz3-half-surface19-p3e-3-v1",
+    "clifford4-l16-surface3-p3e-3-v1-dev",
+    "clifford4-l16-surface5-p3e-3-v1-dev",
+    "clifford4-l16-surface7-p3e-3-v1-dev",
+    "clifford4-l16-surface9-p3e-3-v1-dev"
+   ],
+   "debug": [
+    "cnot2-surface7-p9p6e-4-v1-dev",
+    "cnot2-surface9-p1p4e-3-v1-dev",
+    "cnot2-surface11-p1p7e-3-v1-dev",
+    "cnot2-surface13-p1p9e-3-v1-dev",
+    "cnot8-surface7-p3p5e-4-v1-dev",
+    "cnot8-surface9-p5e-4-v1-dev",
+    "cnot8-surface11-p5p9e-4-v1-dev",
+    "surg2-xx-surface3-p8e-4-v1-dev",
+    "ghz3-half-surface19-p3e-3-v1-dev",
+    "clifford4-l16-surface3-p3e-3-v1-dev",
+    "clifford4-l16-surface5-p3e-3-v1-dev",
+    "clifford4-l16-surface7-p3e-3-v1-dev",
+    "clifford4-l16-surface9-p3e-3-v1-dev"
+   ],
+   "daily_limit": 15,
+   "daily_instance_limit": 3,
+   "daily_batch_limit": 15,
+   "max_open_batches": 6
+  },
+  "bbcycle": {
+   "title": "Syndrome-extraction cycles for the gross and two-gross codes under a frozen decoder (bb-cycle)",
+   "order": [
+    [
+     "errors",
+     "min"
+    ]
+   ],
+   "show": [
+    "errors",
+    "ler_shot",
+    "ler_round",
+    "errors_x",
+    "ci_x",
+    "errors_z",
+    "ci_z",
+    "ticks",
+    "cx"
+   ],
+   "rational": [
+    "ler_shot",
+    "ler_round"
+   ],
+   "instances": [
+    "bb144-cycle-p3e-3-v1",
+    "bb288-cycle-p4p5e-3-v1",
+    "bb72-cycle-p2e-3-v1-dev",
+    "bb144-cycle-p2e-3-v1-dev",
+    "bb288-cycle-p2e-3-v1-dev"
+   ],
+   "debug": [
+    "bb72-cycle-p2e-3-v1-dev",
+    "bb144-cycle-p2e-3-v1-dev",
+    "bb288-cycle-p2e-3-v1-dev"
+   ],
+   "lifetime_limit": 12,
+   "private_keys": true,
+   "max_artifact_bytes": 262144,
+   "cpu_seconds": 60,
+   "mem_mb": 512,
+   "wall_seconds": 120,
+   "daily_limit": 3
+  },
+  "bbcycleown": {
+   "title": "bb-cycle with your own decoder: a stored cycle's fresh batch, decoded by you (bb-cycle-own)",
+   "order": [
+    [
+     "errors",
+     "min"
+    ]
+   ],
+   "show": [
+    "errors",
+    "ler_shot",
+    "ler_round",
+    "errors_x",
+    "errors_z",
+    "cycle",
+    "decoder"
+   ],
+   "rational": [
+    "ler_shot",
+    "ler_round"
+   ],
+   "instances": [
+    "bb144-cycle-p3e-3-v1",
+    "bb288-cycle-p4p5e-3-v1",
+    "bb72-cycle-p2e-3-v1-dev",
+    "bb144-cycle-p2e-3-v1-dev",
+    "bb288-cycle-p2e-3-v1-dev"
+   ],
+   "debug": [
+    "bb72-cycle-p2e-3-v1-dev",
+    "bb144-cycle-p2e-3-v1-dev",
+    "bb288-cycle-p2e-3-v1-dev"
+   ],
+   "fresh_batches": true,
+   "batch_debug": true,
+   "cycle_board": "bbcycle",
+   "batch_hours": 168,
+   "file_days": 3,
+   "private_keys": true,
+   "max_artifact_bytes": 2097152,
+   "cpu_seconds": 15,
+   "mem_mb": 512,
+   "wall_seconds": 60,
+   "daily_limit": 3
+  },
+  "rslocator": {
+   "title": "Fewest Toffoli gates for the Reed-Solomon locator (rs-locator, t = 2 and t = 3 kernels)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "gates",
+    "ancillas"
+   ],
+   "instances": [
+    "rs-q16-t2-a64",
+    "rs-q32-t2-a96",
+    "rs-q16-t2-a64-mx",
+    "rs-q32-t2-a96-mx",
+    "rs-q16-t3-a160",
+    "rs-q16-t3-a160-mx"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 262144,
+   "instance_max_artifact_bytes": {
+    "rs-q16-t3-a160": 524288,
+    "rs-q16-t3-a160-mx": 524288
+   },
+   "cpu_seconds": 60,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "intsqrt": {
+   "title": "Fewest Toffoli gates for an exact integer square root (integer-sqrt)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ],
+    [
+     "ancillas",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "gates",
+    "ancillas"
+   ],
+   "instances": [
+    "isqrt-n16-a16",
+    "isqrt-n16-a64",
+    "isqrt-n20-a20",
+    "isqrt-n20-a80",
+    "isqrt-n16-a16-mx",
+    "isqrt-n16-a64-mx",
+    "isqrt-n20-a20-mx",
+    "isqrt-n20-a80-mx"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 4194304,
+   "cpu_seconds": 120,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "purify": {
+   "title": "Fourteen noisy Bell pairs into two: highest acceptance at joint fidelity 999/1000 (bell-purify)",
+   "order": [
+    [
+     "acceptance",
+     "max"
+    ],
+    [
+     "fidelity",
+     "max"
+    ]
+   ],
+   "show": [
+    "acceptance",
+    "fidelity"
+   ],
+   "rational": [
+    "acceptance",
+    "fidelity"
+   ],
+   "instances": [
+    "bp-14to2-f90-t999",
+    "bp-14to2-ionq-t999",
+    "bp-6to1-ionq-t99",
+    "bp-12to2-f90",
+    "bp-6to1-f90"
+   ],
+   "debug": [
+    "bp-12to2-f90",
+    "bp-6to1-f90",
+    "bp-6to1-ionq-t99"
+   ],
+   "max_artifact_bytes": 1048576,
+   "cpu_seconds": 120,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "asin": {
+   "title": "Fewest Toffoli gates for the HHL arcsin angle (arcsin-kernel)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "qubits",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "qubits",
+    "gates"
+   ],
+   "instances": [
+    "asin-hhl21",
+    "asin-hhl21-mx",
+    "asin-hhl9",
+    "asin-hhl9-mx"
+   ],
+   "debug": [
+    "asin-hhl9",
+    "asin-hhl9-mx"
+   ],
+   "max_artifact_bytes": 4194304,
+   "cpu_seconds": 120,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "pis": {
+   "title": "Recover a planted independent space of a cubic over GF(2) (planted-indspace)",
+   "order": [
+    [
+     "dim",
+     "max"
+    ]
+   ],
+   "show": [
+    "dim"
+   ],
+   "instances": [
+    "pis-n64",
+    "pis-n96",
+    "pis-n128",
+    "pis-n32-debug"
+   ],
+   "debug": [
+    "pis-n32-debug"
+   ],
+   "max_artifact_bytes": 65536,
+   "cpu_seconds": 30,
+   "mem_mb": 256,
+   "daily_limit": 3
+  },
+  "invsqrt": {
+   "title": "Inverse square root phasing, Kaggle task (display only)",
+   "result_source": "kaggle_public",
+   "accept_submissions": false,
+   "submissions_not_before": "2027-01-21T00:00:00Z",
+   "order": [
+    [
+     "cost",
+     "min"
+    ]
+   ],
+   "show": [
+    "cost"
+   ],
+   "instances": [
+    "kaggle-2026-v1"
+   ],
+   "debug": []
+  },
+  "dqi": {
+   "title": "Reversible Reed-Solomon decoding for DQI, Kaggle task (display only)",
+   "result_source": "kaggle_public",
+   "accept_submissions": false,
+   "submissions_not_before": "2027-01-21T00:00:00Z",
+   "order": [
+    [
+     "cost",
+     "min"
+    ]
+   ],
+   "show": [
+    "cost"
+   ],
+   "instances": [
+    "kaggle-2026-v1"
+   ],
+   "debug": []
+  },
+  "dfthcsos": {
+   "title": "FeMoCo Hamiltonian block encoding, Kaggle task (display only)",
+   "result_source": "kaggle_public",
+   "accept_submissions": false,
+   "submissions_not_before": "2027-01-21T00:00:00Z",
+   "order": [
+    [
+     "cost",
+     "min"
+    ]
+   ],
+   "show": [
+    "cost"
+   ],
+   "instances": [
+    "kaggle-2026-v1"
+   ],
+   "debug": []
+  },
+  "hamevo": {
+   "title": "Fewest Pauli rotations for an 8-qubit Hamiltonian evolution within spectral error 1/1000 (hamiltonian-evolution)",
+   "order": [
+    [
+     "rotations",
+     "min"
+    ],
+    [
+     "weight",
+     "min"
+    ]
+   ],
+   "show": [
+    "rotations",
+    "weight"
+   ],
+   "instances": [
+    "hev-xx-debug",
+    "hev-zz8-debug",
+    "hev-heis8",
+    "hev-hub8"
+   ],
+   "debug": [
+    "hev-xx-debug",
+    "hev-zz8-debug"
+   ],
+   "cpu_seconds": 240,
+   "mem_mb": 1024,
+   "max_artifact_bytes": 6291456,
+   "daily_limit": 3
+  },
+  "zoned": {
+   "title": "Fastest atom-transport schedule for a circuit on a zoned neutral-atom machine (zoned-transport)",
+   "order": [
+    [
+     "makespan_ns",
+     "min"
+    ],
+    [
+     "transfers",
+     "min"
+    ]
+   ],
+   "show": [
+    "makespan_ns",
+    "transfers"
+   ],
+   "instances": [
+    "zt-toy4",
+    "zt-qft18",
+    "zt-qft29",
+    "zt-ghz78",
+    "zt-surf-d7",
+    "zt-surf-d3"
+   ],
+   "debug": [
+    "zt-toy4",
+    "zt-surf-d3"
+   ],
+   "cpu_seconds": 60,
+   "mem_mb": 512,
+   "max_artifact_bytes": 4194304,
+   "daily_limit": 3
+  },
+  "fibcnot": {
+   "title": "Lowest-leakage CNOT braid of six Fibonacci anyons in at most 128 exchanges (fib-cnot)",
+   "order": [
+    [
+     "leak",
+     "min"
+    ],
+    [
+     "length",
+     "min"
+    ]
+   ],
+   "show": [
+    "leak",
+    "length",
+    "d"
+   ],
+   "rational": [
+    "leak"
+   ],
+   "instances": [
+    "fib-cnot-128",
+    "fib-cnot-64",
+    "fib-cnot-12"
+   ],
+   "debug": [
+    "fib-cnot-64",
+    "fib-cnot-12"
+   ],
+   "cpu_seconds": 10,
+   "mem_mb": 256,
+   "max_artifact_bytes": 4096,
+   "daily_limit": 3
+  },
+  "fusion": {
+   "title": "Fewest expected photons for an adaptive Type-I fusion policy that builds a photonic grid state (fusion-policy)",
+   "order": [
+    [
+     "photons",
+     "min"
+    ],
+    [
+     "fusions",
+     "min"
+    ],
+    [
+     "peak_live",
+     "min"
+    ]
+   ],
+   "show": [
+    "photons",
+    "fusions",
+    "peak_live"
+   ],
+   "rational": [
+    "photons",
+    "fusions"
+   ],
+   "rational_max_log2": 530,
+   "instances": [
+    "fp-path2",
+    "fp-path3",
+    "fp-path5",
+    "fp-type1-grid4x4",
+    "fp-type1-grid5x5",
+    "fp-type1-grid5x8"
+   ],
+   "max_artifact_bytes": 4194304,
+   "debug": [
+    "fp-path2",
+    "fp-path3",
+    "fp-path5"
+   ],
+   "cpu_seconds": 120,
+   "mem_mb": 256,
+   "daily_limit": 3
+  },
+  "mlnand": {
+   "title": "Shallowest NAND network for an exact surface-code decoder (ml-nand)",
+   "order": [
+    [
+     "depth",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ]
+   ],
+   "show": [
+    "depth",
+    "gates"
+   ],
+   "instances": [
+    "mln-d5-p1e3",
+    "mln-d5-p1e1",
+    "mln-d3r2-p1e2",
+    "mln-d3-debug"
+   ],
+   "debug": [
+    "mln-d3-debug"
+   ],
+   "cpu_seconds": 30,
+   "mem_mb": 256,
+   "max_artifact_bytes": 2097152,
+   "daily_limit": 3
+  },
+  "mub": {
+   "title": "Most mutually unbiased bases in dimensions 12 and 36 (mub-count)",
+   "order": [
+    [
+     "bases",
+     "max"
+    ]
+   ],
+   "show": [
+    "bases",
+    "m"
+   ],
+   "instances": [
+    "mub-d12",
+    "mub-d36",
+    "mub-d6"
+   ],
+   "debug": [
+    "mub-d6"
+   ],
+   "max_artifact_bytes": 1048576,
+   "cpu_seconds": 60,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "transt": {
+   "title": "Fewest qubits for a distance-seven binary CSS code with a transversal T gate (transversal-t)",
+   "order": [
+    [
+     "n",
+     "min"
+    ]
+   ],
+   "show": [
+    "n"
+   ],
+   "instances": [
+    "tt-d7",
+    "tt-d5",
+    "tt-d3"
+   ],
+   "debug": [
+    "tt-d5",
+    "tt-d3"
+   ],
+   "max_artifact_bytes": 65536,
+   "cpu_seconds": 60,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "lightop": {
+   "title": "Lightest logical operator of a quantum LDPC code (light-logical)",
+   "order": [
+    [
+     "weight",
+     "min"
+    ]
+   ],
+   "show": [
+    "weight"
+   ],
+   "instances": [
+    "c10-9216",
+    "tricycle-480-15",
+    "c1-2592"
+   ],
+   "debug": [
+    "c1-2592"
+   ],
+   "cpu_seconds": 30,
+   "mem_mb": 256,
+   "max_artifact_bytes": 131072,
+   "daily_limit": 3
+  },
+  "magicprep": {
+   "title": "Fewest CNOTs for a distance-5 T-state preparation in the 17-qubit colour code (ft-magicprep)",
+   "order": [
+    [
+     "cx",
+     "min"
+    ],
+    [
+     "qubits",
+     "min"
+    ],
+    [
+     "ops",
+     "min"
+    ]
+   ],
+   "show": [
+    "cx",
+    "qubits",
+    "ops"
+   ],
+   "instances": [
+    "mp-c17-d5",
+    "mp-c7-d3",
+    "mp-c17-d3"
+   ],
+   "debug": [
+    "mp-c17-d3"
+   ],
+   "max_artifact_bytes": 65536,
+   "cpu_seconds": 1800,
+   "mem_mb": 2048,
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "codetable": {
+   "title": "Most logical qubits at fixed length and distance: stabilizer codes (code-table)",
+   "order": [
+    [
+     "k",
+     "max"
+    ]
+   ],
+   "show": [
+    "k"
+   ],
+   "instances": [
+    "ct-n245-d5",
+    "ct-n252-d6",
+    "ct-n119-d7",
+    "ct-n136-d7",
+    "ct-n85-d8",
+    "ct-n5-d3"
+   ],
+   "debug": [
+    "ct-n5-d3"
+   ],
+   "max_artifact_bytes": 65536,
+   "cpu_seconds": 120,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "secpsplit": {
+   "paused": true,
+   "accept_submissions": false,
+   "verifier_offline": true,
+   "title": "Smallest largest run: Shor's algorithm on one secp256k1 key, split into runs (secp256k1-split)",
+   "order": [
+    [
+     "largest_run",
+     "min"
+    ],
+    [
+     "campaign_toffoli",
+     "min"
+    ],
+    [
+     "run_qubits",
+     "min"
+    ]
+   ],
+   "show": [
+    "largest_run",
+    "run_toffoli",
+    "run_qubits",
+    "t_count",
+    "runs",
+    "success"
+   ],
+   "rational": [
+    "success",
+    "split_gain"
+   ],
+   "instances": [
+    "secp256k1-split-v1"
+   ],
+   "debug": [],
+   "cpu_seconds": 900,
+   "mem_mb": 2048,
+   "max_artifact_bytes": 67112960,
+   "verification_kind": "statistical",
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "qccd": {
+   "title": "Shortest trapped-ion QCCD schedule of a syndrome-extraction cycle (qccd-schedule)",
+   "order": [
+    [
+     "t_end_us",
+     "min"
+    ],
+    [
+     "transports",
+     "min"
+    ],
+    [
+     "swaps",
+     "min"
+    ]
+   ],
+   "show": [
+    "t_end_us",
+    "transports",
+    "swaps",
+    "x_crossings",
+    "x_busy_us"
+   ],
+   "instances": [
+    "qccd-ring-cc5",
+    "qccd-grid-cc7",
+    "qccd-ring-cc3",
+    "qccd-toy",
+    "qccd-grid-helix20"
+   ],
+   "debug": [
+    "qccd-ring-cc3",
+    "qccd-toy"
+   ],
+   "max_artifact_bytes": 4194304,
+   "cpu_seconds": 60,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "bbdcirc": {
+   "title": "Highest certified circuit distance of a depth-7 syndrome cycle of the [[90,8,10]] bicycle code (bb-dcirc)",
+   "order": [
+    [
+     "distance",
+     "max"
+    ],
+    [
+     "min_weight_sets",
+     "min"
+    ]
+   ],
+   "show": [
+    "distance",
+    "min_weight_sets"
+   ],
+   "instances": [
+    "bb90-d7",
+    "bb72-d7"
+   ],
+   "debug": [
+    "bb72-d7"
+   ],
+   "max_artifact_bytes": 65536,
+   "cpu_seconds": 9000,
+   "wall_seconds": 9600,
+   "mem_mb": 2048,
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "lstiles": {
+   "title": "Smallest tile-step volume for lattice-surgery compilation in Litinski's tile model (ls-tiles)",
+   "order": [
+    [
+     "volume",
+     "min"
+    ],
+    [
+     "steps",
+     "min"
+    ],
+    [
+     "area",
+     "min"
+    ]
+   ],
+   "show": [
+    "volume",
+    "steps",
+    "area"
+   ],
+   "instances": [
+    "lst-cuccaro16",
+    "lst-qrom64",
+    "lst-cuccaro8",
+    "lst-random100"
+   ],
+   "debug": [
+    "lst-cuccaro8",
+    "lst-random100"
+   ],
+   "max_artifact_bytes": 8388608,
+   "cpu_seconds": 60,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "qreuse": {
+   "title": "Fewest physical qubits for a 400- or 800-qubit MaxCut QAOA circuit with mid-circuit measurement and qubit reuse (qubit-reuse)",
+   "order": [
+    [
+     "wires",
+     "min"
+    ],
+    [
+     "depth",
+     "min"
+    ]
+   ],
+   "show": [
+    "wires",
+    "depth",
+    "peak_live",
+    "fits"
+   ],
+   "instances": [
+    "qr-maxcut3-n400",
+    "qr-maxcut3-n800",
+    "qr-maxcut3-n200",
+    "qr-mps-n100"
+   ],
+   "debug": [
+    "qr-maxcut3-n200",
+    "qr-mps-n100"
+   ],
+   "max_artifact_bytes": 1048576,
+   "cpu_seconds": 60,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "bicycle": {
+   "title": "Lowest modeled loss of an instruction program for IBM's bicycle architecture that runs a Clifford+T circuit (bicycle-isa)",
+   "order": [
+    [
+     "loss_e12",
+     "min"
+    ],
+    [
+     "makespan",
+     "min"
+    ],
+    [
+     "instructions",
+     "min"
+    ]
+   ],
+   "show": [
+    "loss",
+    "makespan",
+    "instructions"
+   ],
+   "rational": [
+    "loss"
+   ],
+   "instances": [
+    "bi-adder28-m3",
+    "bi-mult45-m5"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 67108864,
+   "cpu_seconds": 3600,
+   "mem_mb": 2048,
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "simlayout": {
+   "title": "Fastest distributed state-vector schedule in model seconds on JUPITER Booster or Frontier (sim-layout)",
+   "order": [
+    [
+     "time",
+     "min"
+    ],
+    [
+     "kernel_time",
+     "min"
+    ]
+   ],
+   "show": [
+    "time",
+    "comm_time",
+    "kernel_time",
+    "exchanges",
+    "net_exchanges",
+    "node_exchanges",
+    "net_bytes",
+    "node_bytes",
+    "sweeps",
+    "max_width",
+    "max_d"
+   ],
+   "rational": [
+    "time",
+    "comm_time",
+    "kernel_time"
+   ],
+   "instances": [
+    "sl-rcs42-J",
+    "sl-rcs42-F",
+    "sl-qv40-F",
+    "sl-hub40-F",
+    "sl-qpe42-J",
+    "sl-qaoa40-F",
+    "sl-mc44-J",
+    "sl-fadd42-J",
+    "sl-toy5",
+    "sl-rcs42-J-total",
+    "sl-rcs42-F-total",
+    "sl-qv40-F-total",
+    "sl-hub40-F-total",
+    "sl-qpe42-J-total",
+    "sl-qaoa40-F-total",
+    "sl-mc44-J-total"
+   ],
+   "debug": [
+    "sl-fadd42-J",
+    "sl-toy5"
+   ],
+   "max_artifact_bytes": 1048576,
+   "cpu_seconds": 60,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "mldplan": {
+   "title": "Cheapest contraction plan for one exact maximum-likelihood decoding query on the decoder board's d = 5 surface and colour memory circuits (mld-plan)",
+   "order": [
+    [
+     "mults",
+     "min"
+    ]
+   ],
+   "show": [
+    "log2_mults",
+    "log2_peak",
+    "mults",
+    "peak"
+   ],
+   "instances": [
+    "mld-surface5-si1000-p2e-3",
+    "mld-color5-uniform-p1p5e-3"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 8388608,
+   "cpu_seconds": 10,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "sciup": {
+   "title": "Lowest exact variational energy of at most 2^16 determinants with integer coefficients for a frozen active-space Hamiltonian (sci-upper)",
+   "order": [
+    [
+     "uha_rank",
+     "min"
+    ]
+   ],
+   "show": [
+    "energy_uha",
+    "energy",
+    "support"
+   ],
+   "rational": [
+    "e_rank"
+   ],
+   "instances": [
+    "sci-fe4s4-m16",
+    "sci-femoco54-m16",
+    "sci-p450-m16",
+    "sci-ru-xviii-m16",
+    "sci-fe2s2-m16",
+    "sci-n2-sto3g",
+    "sci-basis-fe4s4-m16",
+    "sci-hubbard8-m16",
+    "sci-hubbard4-m8"
+   ],
+   "retired_cells": {
+    "sci-basis-fe4s4-m16": "sci-fe4s4-m16"
+   },
+   "debug": [
+    "sci-n2-sto3g"
+   ],
+   "max_artifact_bytes": 8388608,
+   "cpu_seconds": 600,
+   "mem_mb": 2048,
+   "daily_limit": 10,
+   "weekly_limit": 25
+  },
+  "chipmem": {
+   "title": "Highest certified circuit distance of a one-qubit memory on IBM's ibm_boston with three dead qubits (chip-memory)",
+   "order": [
+    [
+     "distance",
+     "max"
+    ],
+    [
+     "cz_layers",
+     "min"
+    ],
+    [
+     "cz_gates",
+     "min"
+    ]
+   ],
+   "show": [
+    "distance",
+    "cz_layers",
+    "cz_gates"
+   ],
+   "instances": [
+    "cm-boston-r8",
+    "cm-boston-d3"
+   ],
+   "debug": [
+    "cm-boston-d3"
+   ],
+   "max_artifact_bytes": 4194304,
+   "cpu_seconds": 9000,
+   "wall_seconds": 9600,
+   "mem_mb": 2048,
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "stackwire": {
+   "title": "Fewest chip tiers to wire IBM's gross and two-gross code memories, every coupler replayed at fixed track capacity and clearance (stack-wiring)",
+   "order": [
+    [
+     "tiers",
+     "min"
+    ],
+    [
+     "tsvs",
+     "min"
+    ],
+    [
+     "length",
+     "min"
+    ]
+   ],
+   "show": [
+    "tiers",
+    "tsvs",
+    "length",
+    "bumps"
+   ],
+   "instances": [
+    "sw-gross-144",
+    "sw-twogross-288"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 4194304,
+   "cpu_seconds": 60,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "codeprep": {
+   "title": "Fewest two-qubit gates to prepare the logical zero state of IBM's gross code [[144,12,12]] on its 144 wires, every stabilizer replayed with its sign (code-prep)",
+   "order": [
+    [
+     "twoq",
+     "min"
+    ],
+    [
+     "depth",
+     "min"
+    ]
+   ],
+   "show": [
+    "twoq",
+    "depth",
+    "cx",
+    "cz"
+   ],
+   "ties": "share",
+   "instances": [
+    "gross-144"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 4194304,
+   "cpu_seconds": 300,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "eocnot": {
+   "title": "Fewest exchange pulses for an exact encoded CNOT between two exchange-only spin qubits on a line of six spins (eo-cnot)",
+   "order": [
+    [
+     "pulses",
+     "min"
+    ],
+    [
+     "layers",
+     "min"
+    ]
+   ],
+   "show": [
+    "pulses",
+    "layers"
+   ],
+   "ties": "share",
+   "instances": [
+    "eo-cnot-line6"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 2097152,
+   "cpu_seconds": 300,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "cczpulse": {
+   "title": "Fewest atoms per logical CCZ from one physical CCZ pulse across three code blocks, every block at distance at least d (ccz-pulse)",
+   "order": [
+    [
+     "atoms_per_ccz",
+     "min"
+    ]
+   ],
+   "rational": [
+    "atoms_per_ccz"
+   ],
+   "show": [
+    "atoms_per_ccz",
+    "atoms",
+    "r",
+    "gates"
+   ],
+   "ties": "share",
+   "instances": [
+    "ccz-pulse-d3",
+    "ccz-pulse-d4",
+    "ccz-pulse-d5"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 1048576,
+   "cpu_seconds": 60,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "pnetvol": {
+   "title": "Least Clifford volume for one Strang step of the 8 x 8 Fermi-Hubbard model in the compact encoding (pauli-network-volume)",
+   "order": [
+    [
+     "V",
+     "min"
+    ],
+    [
+     "cx",
+     "min"
+    ]
+   ],
+   "show": [
+    "V",
+    "cx",
+    "single_qubit_cliffords",
+    "gates"
+   ],
+   "instances": [
+    "pn-dk8-strang"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 4194304,
+   "cpu_seconds": 30,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "factorymove": {
+   "title": "Fastest atom-transport schedule for one cycle of QuEra and Harvard's f = 3 magic-state factory on its released layout (factory-move)",
+   "order": [
+    [
+     "time_ns",
+     "min"
+    ]
+   ],
+   "show": [
+    "time_ns",
+    "jobs",
+    "moves"
+   ],
+   "ties": "share",
+   "instances": [
+    "factory-move-f3-n4",
+    "factory-move-f3-n2"
+   ],
+   "debug": [],
+   "max_artifact_bytes": 1048576,
+   "cpu_seconds": 10,
+   "mem_mb": 512,
+   "daily_limit": 3
+  },
+  "f3subsetsum": {
+   "title": "Find a nonempty set of random vectors over F_3 that sums to zero (f3-subsetsum)",
+   "order": [
+    [
+     "solved",
+     "max"
+    ]
+   ],
+   "show": [
+    "solved",
+    "size"
+   ],
+   "instances": [
+    "f3-n160",
+    "f3-n64-easy",
+    "f3-n64-cal"
+   ],
+   "debug": [
+    "f3-n64-easy",
+    "f3-n64-cal"
+   ],
+   "max_artifact_bytes": 65536,
+   "cpu_seconds": 10,
+   "mem_mb": 256,
+   "daily_limit": 3
+  },
+  "blockwidth": {
+   "title": "Lightest accessible logical operators of IonQ's memory codes: the block width (block-width)",
+   "order": [
+    [
+     "block_width",
+     "min"
+    ],
+    [
+     "total_weight",
+     "min"
+    ]
+   ],
+   "show": [
+    "block_width",
+    "total_weight"
+   ],
+   "instances": [
+    "q102-lw3",
+    "q70-lw6"
+   ],
+   "debug": [
+    "q70-lw6"
+   ],
+   "max_artifact_bytes": 8388608,
+   "cpu_seconds": 60,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "leanfactor": {
+   "title": "Prove the cost of a factoring algorithm in Lean (lean-factor)",
+   "order": [
+    [
+     "e",
+     "min"
+    ],
+    [
+     "k",
+     "min"
+    ],
+    [
+     "C",
+     "min"
+    ]
+   ],
+   "show": [
+    "e",
+    "k",
+    "C"
+   ],
+   "rational": [
+    "e",
+    "k"
+   ],
+   "rational_max_log2": 1000,
+   "instances": [
+    "lf-model-v1"
+   ],
+   "max_artifact_bytes": 8388608,
+   "cpu_seconds": 1800,
+   "mem_mb": 16000,
+   "daily_limit": 3
+  },
+  "rsaladder": {
+   "paused": true,
+   "accept_submissions": false,
+   "verifier_offline": true,
+   "title": "Factor the RSA challenge numbers and find the discrete logarithms of the Certicom ECC challenge (rsa-ladder)",
+   "order": [
+    [
+     "solved",
+     "max"
+    ]
+   ],
+   "show": [
+    "solved"
+   ],
+   "instances": [
+    "rsa-280",
+    "rsa-290",
+    "rsa-300",
+    "rsa-309",
+    "rsa-1024",
+    "rsa-310",
+    "rsa-320",
+    "rsa-330",
+    "rsa-340",
+    "rsa-350",
+    "rsa-360",
+    "rsa-370",
+    "rsa-380",
+    "rsa-390",
+    "rsa-400",
+    "rsa-410",
+    "rsa-420",
+    "rsa-430",
+    "rsa-440",
+    "rsa-450",
+    "rsa-460",
+    "rsa-1536",
+    "rsa-470",
+    "rsa-480",
+    "rsa-490",
+    "rsa-500",
+    "rsa-617",
+    "rsa-2048",
+    "ecc2k-130",
+    "ecc2-131",
+    "eccp-131",
+    "rsa-100",
+    "rsa-110",
+    "rsa-120",
+    "rsa-129",
+    "rsa-130",
+    "rsa-140",
+    "rsa-150",
+    "rsa-155",
+    "rsa-160",
+    "rsa-170",
+    "rsa-576",
+    "rsa-180",
+    "rsa-190",
+    "rsa-640",
+    "rsa-200",
+    "rsa-210",
+    "rsa-704",
+    "rsa-220",
+    "rsa-230",
+    "rsa-232",
+    "rsa-768",
+    "rsa-240",
+    "rsa-250",
+    "rsa-260",
+    "rsa-270",
+    "rsa-896",
+    "ecc2k-108",
+    "ecc2-109",
+    "eccp-109"
+   ],
+   "debug": [
+    "rsa-100",
+    "rsa-110",
+    "rsa-120",
+    "rsa-129",
+    "rsa-130",
+    "rsa-140",
+    "rsa-150",
+    "rsa-155",
+    "rsa-160",
+    "rsa-170",
+    "rsa-576",
+    "rsa-180",
+    "rsa-190",
+    "rsa-640",
+    "rsa-200",
+    "rsa-210",
+    "rsa-704",
+    "rsa-220",
+    "rsa-230",
+    "rsa-232",
+    "rsa-768",
+    "rsa-240",
+    "rsa-250",
+    "rsa-260",
+    "rsa-270",
+    "rsa-896",
+    "ecc2k-108",
+    "ecc2-109",
+    "eccp-109"
+   ],
+   "max_artifact_bytes": 4096,
+   "cpu_seconds": 10,
+   "mem_mb": 256,
+   "daily_limit": 3
+  },
+  "crystalsu3": {
+   "title": "Fewest Toffoli gates for the multiplication and inversion gates of a finite SU(3) subgroup (crystal-su3)",
+   "order": [
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ],
+    [
+     "workspace",
+     "min"
+    ]
+   ],
+   "show": [
+    "toffoli",
+    "mul_toffoli",
+    "inv_toffoli",
+    "gates",
+    "workspace"
+   ],
+   "instances": [
+    "sigma360x3",
+    "sigma216x3"
+   ],
+   "max_artifact_bytes": 33554432,
+   "cpu_seconds": 120,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "chemcx": {
+   "title": "Fewest CX gates to prepare a hydrogen chain's ground state to chemical accuracy (chem-cx)",
+   "order": [
+    [
+     "cx",
+     "min"
+    ],
+    [
+     "depth",
+     "min"
+    ]
+   ],
+   "show": [
+    "cx",
+    "depth",
+    "gates"
+   ],
+   "ties": "share",
+   "instances": [
+    "h6-r150",
+    "h4-r150"
+   ],
+   "max_artifact_bytes": 25165824,
+   "cpu_seconds": 120,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "hlfdepth": {
+   "title": "Shallowest exact classical circuit for the 2D hidden linear function (hlf-depth)",
+   "order": [
+    [
+     "depth",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ]
+   ],
+   "show": [
+    "depth",
+    "gates"
+   ],
+   "ties": "share",
+   "instances": [
+    "hlf-3x3",
+    "hlf-2x4",
+    "hlf-2x3",
+    "hlf-2x2"
+   ],
+   "debug": [
+    "hlf-2x2"
+   ],
+   "max_artifact_bytes": 2097152,
+   "cpu_seconds": 60,
+   "mem_mb": 1024,
+   "daily_limit": 3
+  },
+  "hlfdepthlb": {
+   "title": "Certified lower bounds on the depth of exact classical circuits for the 2D hidden linear function (hlf-depth-lb)",
+   "order": [
+    [
+     "lower",
+     "max"
+    ]
+   ],
+   "show": [
+    "lower"
+   ],
+   "ties": "share",
+   "instances": [
+    "hlf-3x3",
+    "hlf-2x4",
+    "hlf-2x3",
+    "hlf-2x2"
+   ],
+   "debug": [
+    "hlf-2x2"
+   ],
+   "max_artifact_bytes": 67108864,
+   "cpu_seconds": 300,
+   "mem_mb": 2048,
+   "daily_limit": 3
+  },
+  "leanqprog": {
+   "title": "Prove quantum programs correct and cheap in Lean, on DeepMind's specifications (lean-qprog)",
+   "order": [
+    [
+     "cost",
+     "min"
+    ]
+   ],
+   "show": [
+    "cost"
+   ],
+   "rational": [
+    "cost"
+   ],
+   "rational_max_log2": 1000,
+   "instances": [
+    "arcsin-k25",
+    "fa-m1-k1",
+    "fa-m1-k2",
+    "fa-m1-k4",
+    "fa-m1-k8",
+    "fa-m1-k16",
+    "fa-m1-k32",
+    "fa-m1-k64",
+    "fa-m1-k128",
+    "fa-m1-k256",
+    "fa-m1-k512",
+    "fa-m1-k1024",
+    "fa-m2-k1",
+    "fa-m2-k2",
+    "fa-m2-k4",
+    "fa-m2-k8",
+    "fa-m2-k16",
+    "fa-m2-k32",
+    "fa-m2-k64",
+    "fa-m2-k128",
+    "fa-m2-k256",
+    "fa-m2-k512",
+    "fa-m2-k1024",
+    "fa-m4-k1",
+    "fa-m4-k2",
+    "fa-m4-k4",
+    "fa-m4-k8",
+    "fa-m4-k16",
+    "fa-m4-k32",
+    "fa-m4-k64",
+    "fa-m4-k128",
+    "fa-m4-k256",
+    "fa-m4-k512",
+    "fa-m4-k1024",
+    "fa-m8-k1",
+    "fa-m8-k2",
+    "fa-m8-k4",
+    "fa-m8-k8",
+    "fa-m8-k16",
+    "fa-m8-k32",
+    "fa-m8-k64",
+    "fa-m8-k128",
+    "fa-m8-k256",
+    "fa-m8-k512",
+    "fa-m8-k1024",
+    "fa-m16-k1",
+    "fa-m16-k2",
+    "fa-m16-k4",
+    "fa-m16-k8",
+    "fa-m16-k16",
+    "fa-m16-k32",
+    "fa-m16-k64",
+    "fa-m16-k128",
+    "fa-m16-k256",
+    "fa-m16-k512",
+    "fa-m16-k1024",
+    "fa-m32-k1",
+    "fa-m32-k2",
+    "fa-m32-k4",
+    "fa-m32-k8",
+    "fa-m32-k16",
+    "fa-m32-k32",
+    "fa-m32-k64",
+    "fa-m32-k128",
+    "fa-m32-k256",
+    "fa-m32-k512",
+    "fa-m32-k1024",
+    "fa-m64-k1",
+    "fa-m64-k2",
+    "fa-m64-k4",
+    "fa-m64-k8",
+    "fa-m64-k16",
+    "fa-m64-k32",
+    "fa-m64-k64",
+    "fa-m64-k128",
+    "fa-m64-k256",
+    "fa-m64-k512",
+    "fa-m64-k1024",
+    "fa-m128-k1",
+    "fa-m128-k2",
+    "fa-m128-k4",
+    "fa-m128-k8",
+    "fa-m128-k16",
+    "fa-m128-k32",
+    "fa-m128-k64",
+    "fa-m128-k128",
+    "fa-m128-k256",
+    "fa-m128-k512",
+    "fa-m128-k1024",
+    "fa-m256-k1",
+    "fa-m256-k2",
+    "fa-m256-k4",
+    "fa-m256-k8",
+    "fa-m256-k16",
+    "fa-m256-k32",
+    "fa-m256-k64",
+    "fa-m256-k128",
+    "fa-m256-k256",
+    "fa-m256-k512",
+    "fa-m256-k1024",
+    "fa-m512-k1",
+    "fa-m512-k2",
+    "fa-m512-k4",
+    "fa-m512-k8",
+    "fa-m512-k16",
+    "fa-m512-k32",
+    "fa-m512-k64",
+    "fa-m512-k128",
+    "fa-m512-k256",
+    "fa-m512-k512",
+    "fa-m512-k1024",
+    "fa-m1024-k1",
+    "fa-m1024-k2",
+    "fa-m1024-k4",
+    "fa-m1024-k8",
+    "fa-m1024-k16",
+    "fa-m1024-k32",
+    "fa-m1024-k64",
+    "fa-m1024-k128",
+    "fa-m1024-k256",
+    "fa-m1024-k512",
+    "fa-m1024-k1024"
+   ],
+   "max_artifact_bytes": 33554432,
+   "cpu_seconds": 5400,
+   "mem_mb": 16000,
+   "daily_limit": 3
+  },
+  "rsasplit": {
+   "paused": true,
+   "accept_submissions": false,
+   "verifier_offline": true,
+   "title": "Smallest largest run: Shor's algorithm factoring RSA-2048, split into runs (rsa2048-split)",
+   "order": [
+    [
+     "largest_run",
+     "min"
+    ],
+    [
+     "campaign_toffoli",
+     "min"
+    ],
+    [
+     "peak_qubits",
+     "min"
+    ]
+   ],
+   "show": [
+    "largest_run",
+    "run_toffoli",
+    "run_qubits",
+    "t_count",
+    "runs",
+    "certified_success"
+   ],
+   "instances": [
+    "rsa2048-split-v1",
+    "rsa256-split-debug",
+    "rsa64-split-debug"
+   ],
+   "debug": [
+    "rsa256-split-debug",
+    "rsa64-split-debug"
+   ],
+   "cpu_seconds": 900,
+   "mem_mb": 4096,
+   "max_artifact_bytes": 67112960,
+   "verification_kind": "statistical",
+   "daily_limit": 3,
+   "weekly_limit": 3
+  },
+  "chemfactor": {
+   "title": "Molecular Hamiltonian block-encoding and 1-norm joint compression (chem-factor)",
+   "order": [
+    [
+     "qpe_cost",
+     "min"
+    ]
+   ],
+   "show": [
+    "qpe_cost",
+    "lambda_ha",
+    "c_walk",
+    "kind",
+    "rank",
+    "err_mha"
+   ],
+   "instances": [
+    "chem-femoco54",
+    "chem-p450",
+    "chem-ru-xviii",
+    "chem-fe4s4",
+    "chem-fe2s2",
+    "chem-n2-sto3g"
+   ],
+   "debug": [
+    "chem-n2-sto3g"
+   ],
+   "max_artifact_bytes": 33554432,
+   "cpu_seconds": 60,
+   "mem_mb": 2048,
+   "daily_limit": 15,
+   "weekly_limit": 40
+  },
+  "chemlower": {
+   "title": "Highest certified exact-integer sum-of-squares lower bound on the ground-state energy of an active-space molecular or Hubbard Hamiltonian (chem-lower)",
+   "order": [
+    [
+     "uha_rank",
+     "min"
+    ]
+   ],
+   "show": [
+    "energy_uha",
+    "energy",
+    "families",
+    "witness_rank"
+   ],
+   "rational": [
+    "e_rank"
+   ],
+   "instances": [
+    "cl-fe4s4",
+    "cl-fe2s2",
+    "cl-hubbard4",
+    "cl-n2-stretched",
+    "cl-h8-ring",
+    "cl-n2-sto3g"
+   ],
+   "debug": [
+    "cl-n2-sto3g"
+   ],
+   "max_artifact_bytes": 33554432,
+   "instance_max_artifact_bytes": {
+    "cl-n2-sto3g": 4194304,
+    "cl-h8-ring": 4194304,
+    "cl-n2-stretched": 4194304,
+    "cl-hubbard4": 16777216,
+    "cl-fe2s2": 16777216,
+    "cl-fe4s4": 33554432
+   },
+   "cpu_seconds": 300,
+   "mem_mb": 3072,
+   "daily_limit": 10,
+   "weekly_limit": 30
+  },
+  "chemtrotter": {
+   "title": "Molecular Hamiltonian Trotterization under certified second-order Suzuki-Trotter commutator bounds (chem-trotter)",
+   "order": [
+    [
+     "total_rotations",
+     "min"
+    ]
+   ],
+   "show": [
+    "total_rotations",
+    "r_steps",
+    "c_step",
+    "alpha2",
+    "n_fragments",
+    "trunc_err_mha"
+   ],
+   "instances": [
+    "trot-fe4s4-36o",
+    "trot-femoco-54o",
+    "trot-p450-58o",
+    "trot-ru-xviii-56o",
+    "trot-fe2s2-20o",
+    "trot-n2-10o"
+   ],
+   "debug": [
+    "trot-n2-10o"
+   ],
+   "max_artifact_bytes": 33554432,
+   "cpu_seconds": 600,
+   "mem_mb": 2048,
+   "daily_limit": 10,
+   "weekly_limit": 25
+  },
+  "finpayoff": {
+   "title": "Cheaper reversible quantum derivative pricing oracles (fin-payoff)",
+   "order": [
+    [
+     "tq",
+     "min"
+    ],
+    [
+     "toffoli",
+     "min"
+    ],
+    [
+     "qubits",
+     "min"
+    ],
+    [
+     "gates",
+     "min"
+    ]
+   ],
+   "show": [
+    "tq",
+    "toffoli",
+    "qubits",
+    "gates"
+   ],
+   "instances": [
+    "fin-autocall-gs3x20-mx",
+    "fin-autocall-s2-3x20-mx",
+    "fin-tarf4-mx",
+    "fin-basket2x10-mx",
+    "fin-euro15-mx"
+   ],
+   "debug": [
+    "fin-euro15-mx"
+   ],
+   "max_artifact_bytes": 16777216,
+   "cpu_seconds": 120,
+   "mem_mb": 1024,
+   "daily_limit": 5
+  },
+  "lossdec": {
+   "title": "Neutral-atom delayed-erasure qLDPC decoding (loss-decoder)",
+   "order": [
+    [
+     "errors",
+     "min"
+    ]
+   ],
+   "show": [
+    "errors",
+    "ler_shot",
+    "ler_round"
+   ],
+   "rational": [
+    "ler_shot",
+    "ler_round"
+   ],
+   "cpu_seconds": 15,
+   "wall_seconds": 60,
+   "mem_mb": 512,
+   "max_artifact_bytes": 2097152,
+   "fresh_batches": true,
+   "batch_hours": 168,
+   "open_batches_over": [
+    200000000,
+    1
+   ],
+   "private_keys": true,
+   "file_days": 3,
+   "instances": [
+    "bb288-midswap-corr-p4e-3-q6e-3-v1",
+    "bb288-midswap-corr-p4e-3-q8e-3-v1",
+    "bb144-midswap-corr-p4e-3-q6e-3-v1",
+    "bb144-midswap-jila-v1",
+    "bb144-midswap-corr-q3p5e-3-v1",
+    "bb72-midswap-indep-q5e-3-v1",
+    "bb288-midswap-corr-q3p5e-3-v1",
+    "bb288-midswap-corr-p4e-3-q6e-3-v1-dev",
+    "bb288-midswap-corr-p4e-3-q8e-3-v1-dev",
+    "bb144-midswap-corr-p4e-3-q6e-3-v1-dev",
+    "bb144-midswap-jila-v1-dev",
+    "bb144-midswap-corr-q3p5e-3-v1-dev",
+    "bb72-midswap-indep-q5e-3-v1-dev",
+    "bb288-midswap-corr-q3p5e-3-v1-dev"
+   ],
+   "debug": [
+    "bb288-midswap-corr-p4e-3-q6e-3-v1-dev",
+    "bb288-midswap-corr-p4e-3-q8e-3-v1-dev",
+    "bb144-midswap-corr-p4e-3-q6e-3-v1-dev",
+    "bb144-midswap-jila-v1-dev",
+    "bb144-midswap-corr-q3p5e-3-v1-dev",
+    "bb72-midswap-indep-q5e-3-v1-dev",
+    "bb288-midswap-corr-q3p5e-3-v1-dev"
+   ],
+   "daily_limit": 20,
+   "daily_instance_limit": 3,
+   "daily_batch_limit": 20,
+   "max_open_batches": 8
+  }
+ }
+}
